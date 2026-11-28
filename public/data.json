@@ -1,12 +1,110 @@
 {
-  "fetchedAt": "2026-11-28T22:01:47.374Z",
+  "fetchedAt": "2026-11-28T22:54:13.994Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 3972,
+      "itemCount": 3974,
       "items": [
+        {
+          "id": "6b0b52b04e2d798b04aab6e3",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-28T22:17:51.029Z",
+          "lastUpdated": "2026-11-28T22:17:51.029Z",
+          "createdOn": "2026-11-28T22:16:16.723Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "NOJM IMPROVISATIONS GALA 2026 feat. The Soul Rebels with Big Freedia, Fred Wesley, Corey Henry, James Andrews plus The Wild Tchoupitoulas, NOLA Chorus Girls & More",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "6a8ba5e6ab3a72ddeff04774",
+            "venue": "6aebd42a9424f15c281f85e1",
+            "start-date": "2026-12-06T01:00:00.000Z",
+            "event-time": "7PM - 11PM",
+            "event-description": "<h1>Winter Lights</h1><h2>The Coolest Night in New Orleans: The 2026 New Orleans Jazz Museum Gala </h2><p><strong>Join us for the 9th Annual Improvisations Gala, an unforgettable evening celebrating the music, culture, and creative spirit of New Orleans. Enjoy music across multiple stages, captivating performances, second-line parades, exceptional cuisine, signature cocktails, engaging exhibits, and more—all surrounded by dazzling lighting displays and immersive art installations by Monica Rose Kelly.</strong></p><p>The unparalleled evening begins with a <strong><em>VIP&nbsp;Patron Preview Party from 7pm - 8pm</em></strong> for Patrons and Sponsors, featuring the <strong><em>River Eckert Band</em></strong>, passed hors d’oeuvres and party fare by Messina’s Catering &amp; Events, craft cocktails, and more. </p><p>‍</p><p><strong><em>From 8pm - 11pm on two stages, </em></strong></p><p>Jazz Museum supporters will enjoy an extraordinary lineup of New Orleans and international talent, including: </p><p>‍</p><p>Sunpie &amp; the Louisiana Sunspots </p><p>Sally Baby’s Silver Dollars </p><p>Cha Wa </p><p>The Danny Barker All-Stars featuring Detroit Brooks, Mark Brooks, Freddie Lonzo, Steve Pistorious, Herlin Riley, Greg Stafford, and Dr. Michael White, presented by the Jazz Foundation of America </p><p>The Masakowski Family Trio</p><p>Taipei Jazz Orchestra of Taiwan</p><p>Mikayla Braun Duo </p><p>Treme-Lafitte Brass Band on the Hilton Stage, presented by the Jazz Foundation of America </p><p>‍</p><p>Improv Gala attendees will be treated to an exciting closing show by<strong><em> The Soul Rebels,</em></strong> </p><p>presented by Le Bon Temps Roule, with special appearances by:</p><p><strong><em>Big Freedia, Fred Wesley, James Andrews, Corey Henry, and George Brown. </em></strong></p><p>Throughout the evening, guests will also experience performances by NOLA Chorus Girls, Kit Harris &amp; the N’Awlins D’Awlins Baby Dolls, Big Queen Mary K. Stevenson &amp; the Original Wild Tchoupitoulas, and the NOLA Lolas, and more!&nbsp;</p><p>‍</p><p>Multiple Cocktail Bars and Food Stations throughout the night. </p><p>All proceeds benefit the <strong><em>New Orleans Jazz Museum. </em></strong></p>",
+            "button-text": "TICKETS",
+            "button-link": "https://nolajazzmuseum.org/gala",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a38d5cd9d169080eff44009",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6acc7bcaf993e067e02c890e"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.05_NOJM_impovisations_gala",
+            "slug": "no-26-12-05-nojm-imrpovisations-gala",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Festival",
+            "category-link": null,
+            "venue-name": "New Orleans Jazz Museum",
+            "venue-link": "https://nolajazzmuseum.org/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "funk",
+              "soul",
+              "benefit concert"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0b4f8a17bbb3497c0d6d0d",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-28T22:02:50.322Z",
+          "lastUpdated": "2026-11-28T22:02:50.322Z",
+          "createdOn": "2026-11-28T22:02:50.322Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "JFA presents David Torkanowsky & Ricardo Pascal ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6aebd42a9424f15c281f85e1",
+            "start-date": "2026-12-02T19:00:00.000Z",
+            "event-time": "2PM - 3PM (FREE)",
+            "event-description": "<p>Jazz Foundation of America presents </p><p><strong><em>WEDNESDAY&nbsp;AFTERNOON&nbsp;JAZZ&nbsp;SERIES&nbsp;</em></strong></p><p>featuring:&nbsp;</p><p><strong><em>David Torkanowsky</em></strong> (piano) &amp; <strong><em>Ricardo Pascal </em></strong>(saxophones) </p><p>‍</p><p>Born in the fertile cauldron of New Orleans, <strong><em>David Torkanowsky</em></strong> is a dynamic pianist nurtured by such legends as Danny Barker, Ellis Marsalis, “Snookums” Russell, James Black, the Lastie Family, the French Family, James Booker, Dr. John, June Gardner and Earl Palmer. </p><p>His father, <strong>Werner Torkanowsky,</strong> conducted the New Orleans Philharmonic Symphony Orchestra for two decades, and his Mother, <strong>Teresa Torkanowsky</strong>, was a world renowned Flamenco Artist. David grew up up listening to the world’s most passionate musicians, which is reflected in his emotional approach to the piano. </p><p>David has served as pianist and/or musical director for The Al Hirt Big Band, Boz Scaggs, Gladys Knight, Zoot Sims, Eddie “Lockjaw” Davis, Joe Henderson, Randy Brecker, Chuck Berry, Linda Hopkins, Slide Hampton, James Moody, The Meters, Sonny Fortune, Evan Chrisopher, Dr. John, Lionel Hampton, Zachary Richard, Jon Cleary, John Boutte, Nicholas Payton, The Preservation Hall Jazz Band, The Olympia Brass Band, Ricky Lee Jones, Dave Leibman, Regina Belle, Kirk Whalum, Dianne Reeves, Teri Lynne Carrington, Boney James, Nat Adderley, Christian McBride, Eddie Harris, Harry “Sweets” Edison, Woody Shaw, and Jennifer Holliday. He has won <strong><em>Grammy Awards</em></strong> for his work on<strong><em> Irma Thomas’</em></strong> <em>“After The Rain”</em> album, and <strong><em>Bobby Rush’s</em></strong> 2016 release, <em>“Porcupine Meat”.</em></p><p>‍</p><p>FREE and Open to the Public of All Ages! </p><p>Doors Open at 1:30pm for First-Come, First-Served Seating </p><p>Live Music from 2pm - 3pm </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://nolajazzmuseum.org/events/2026/12/2/jazz-foundation-of-america-jfa-presents",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "698171062ef8be261a524683",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.02_torkanowsky_and_pascal_JFA_weds",
+            "slug": "no-26-12-02-torkanowsky-and-pascal-jfa-weds",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "New Orleans Jazz Museum",
+            "venue-link": "https://nolajazzmuseum.org/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "Free",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b0b47403340d65a6cc1c844",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
