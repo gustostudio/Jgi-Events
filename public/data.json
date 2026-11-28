@@ -1,12 +1,60 @@
 {
-  "fetchedAt": "2026-11-28T16:18:38.829Z",
+  "fetchedAt": "2026-11-28T22:01:47.374Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 3971,
+      "itemCount": 3972,
       "items": [
+        {
+          "id": "6b0b47403340d65a6cc1c844",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-28T21:38:11.824Z",
+          "lastUpdated": "2026-11-28T21:38:11.824Z",
+          "createdOn": "2026-11-28T21:27:28.954Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "RÊVE ON Gala 2026 for Alliance Française Nouvelle Orléans feat. Dee Dee Bridgewater, Victor Campbell, DJ Mathieu Schreyer & More",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "6aaf491b5dba02b8a0f90581",
+            "venue": "6b0b47f6688aca88cfa13b78",
+            "start-date": "2026-12-04T23:00:00.000Z",
+            "event-time": "6PM - 12AM ",
+            "event-description": "<p>This year, Rêve On takes over <a href=\"https://www.lodnola.com/\"><strong>Land of Dreams (201 Decatur Street)</strong></a>, a brand-new club in New Orleans — the perfect setting for an unforgettable night of music, celebration, and French flair!</p><p>The evening kicks off in style with an exclusive VIP &amp; Sponsors Party at 6pm featuring a special performance by Cuban pianist <strong><em>Victor Campbell</em></strong>, a festive buffet, French wine and Champagne, and more. And the celebration continues with the <strong>Rêve On Awards</strong>, which will be presented during the night — honoring the outstanding individuals and partners who bring our Franco-Louisianan community to life.</p><p>Then at 8pm, get ready for an extraordinary private performance by the legendary <strong><em>Dee Dee Bridgewater Quartet</em></strong>, accompanied by delicious bites and drinks. And the night doesn’t stop there! <strong><em>DJ Mathieu Schreyer</em></strong> (France/Los Angeles/KCRW&nbsp;FM)&nbsp;will take over after Ms. DeeDee Bridgewater and keep the celebration going late into the night. <br><br>One night. A brand-new venue. Incredible music. French flair. Pure New Orleans energy. </p><p>All to benefit the <a href=\"https://www.af-neworleans.org/\"><strong><em>Alliance Française Nouvelle Orléan</em></strong></a>s and its public programs.</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.af-neworleans.org/gala2026/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a38c8cd3d7a1c73c9aefaa9",
+              "6acc7bcaf993e067e02c890e"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.04_reve_on_gala",
+            "slug": "no-26-12-04-reve-on-gala",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert + Presentation",
+            "category-link": null,
+            "venue-name": "Land of Dreams",
+            "venue-link": "https://www.lodnola.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "world music",
+              "benefit concert"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b0a299cc70d3bc4b1115212",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
