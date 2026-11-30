@@ -1,12 +1,264 @@
 {
-  "fetchedAt": "2026-11-30T01:49:32.751Z",
+  "fetchedAt": "2026-11-30T03:37:13.367Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4094,
+      "itemCount": 4100,
       "items": [
+        {
+          "id": "6b0ced2d97bfd56273d02a39",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T03:27:41.532Z",
+          "lastUpdated": "2026-11-30T03:27:41.532Z",
+          "createdOn": "2026-11-30T03:27:41.532Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "That's My (Cuban) Neighbor! Benefit Concert feat. Darianna Videaux, Yusa, Victor Campbell & More",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a31911583020f15259a92f1",
+            "start-date": "2026-12-06T17:00:00.000Z",
+            "event-time": "12PM - 5PM",
+            "event-description": "<p><strong><em>That's My (Cuban) Neighbor Benefit Concert! </em></strong></p><p>For community, by community... </p><p>‍</p><p>The second installment of <strong><em>That's My Neighbor NOLA</em></strong> is raising money to bring humanitarian aid to parts of Cuba. </p><p>The musical lineup consists of all Cuban musicians that add a tremendous amount of flavor to our city, including <strong><em>Darianna Videaux, Yusa, Victor Campbell, Katy Cacao, Cesar Bacaró, </em></strong><em>and</em><strong><em> David Navarro plus Alexey Martí.</em></strong><em> </em></p><p>Enjoy Cuban Art, Cuban Food, Dancing, Guest Speakers, a Kids Activity Area, and a Raffle! </p><p>‍</p>",
+            "button-text": "VENUE INFO",
+            "button-link": "http://broadsidenola.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3d90a72a61bee173063f0b",
+              "6a544bb79e83058b040e74b2",
+              "6a3d9097305f37f9c96853be",
+              "6a796060640a614f85bc702b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.06_cuban_neighbor_aid",
+            "slug": "no-26-12-06-cuban-neighbor-aid",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "The Broadside",
+            "venue-link": "https://broadsidenola.com/",
+            "tags-name": [
+              "New Orleans",
+              "Cuban music",
+              "Cuban son",
+              "Cuban jazz",
+              "rumba"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0cebf626859ffc6c6a26d3",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T03:22:30.908Z",
+          "lastUpdated": "2026-11-30T03:22:30.908Z",
+          "createdOn": "2026-11-30T03:22:30.908Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Sally Baby's Silver Dollars ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a3191836c7556447bb46dc0",
+            "start-date": "2026-12-18T02:00:00.000Z",
+            "event-time": "9PM",
+            "event-description": "<p><strong><em>Sally Baby’s Silver Dollars</em> i</strong>s a high-energy roots band steeped in the sounds of early American jazz, blues, and string band traditions. &nbsp;Led by the dynamic guitarist and songwriter <strong><em>Sal Geloso</em></strong>, the group blends vintage swing with a modern edge, incorporating elements of New Orleans R&amp;B, calypso, and second lines through the jazz. canon .They deliver foot-stomping rhythms, tight harmonies, and spirited musicianship that feels equally at home on a festival stage or in a packed neighborhood bar. With a repertoire that moves effortlessly from classic tunes to inventive originals, Sally Baby Silver Dollars captures the grit, joy, and timeless storytelling at the heart of American roots music.</p><p>9pm Show |&nbsp;21+&nbsp;</p><p><strong><em>CASH&nbsp;ONLY&nbsp;at THE&nbsp;DOOR&nbsp;and THE&nbsp;BAR</em></strong><em> </em></p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.instagram.com/bjslounge/?hl=en",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6adda16f0f473cebbae257aa",
+              "6a3db58d49b3972da8b7b5f0",
+              "6aa962bfe4951717245e17ea",
+              "6a3db8d5ea3bd0230cbe619f"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.17_sally_baby_silver_dollars_BJs",
+            "slug": "no-26-12-17-sally-baby-silver-dollars-bjs",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "BJ's Bywater Lounge",
+            "venue-link": "https://www.facebook.com/bjs.bywater/",
+            "tags-name": [
+              "New Orleans",
+              "gypsy jazz",
+              "blues",
+              "Louisiana Roots Music",
+              "singer-songwriter"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0cea7da185e4af38eca4df",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T03:16:13.306Z",
+          "lastUpdated": "2026-11-30T03:16:13.306Z",
+          "createdOn": "2026-11-30T03:16:13.306Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Metropolis Reimagined at 100: Soul in the Machine with live score by W8ing4UFOs",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "6aaf491b5dba02b8a0f90581",
+            "venue": "6addaa6e9a21a1e2cc3c966f",
+            "start-date": "2026-12-06T00:00:00.000Z",
+            "event-time": "7PM",
+            "event-description": "<p>METROPOLIS&nbsp;100: SOUL&nbsp;IN THE&nbsp;MACHINE&nbsp;</p><h3>Reimagining Fritz Lang’s Classic Through Live Sound and New Light</h3><p>Celebrate the 100th anniversary of Fritz Lang’s groundbreaking masterpiece <em>Metropolis</em> with a special screening of the restored Kino version, accompanied by a live musical score performed by <strong><em>W8ing4UFOs.</em></strong></p><p>Following the screening, join W8ing4UFOs, musician Will Hamilton (Kriamu), New Orleans artist Courtney Egan, and NOCCA student and young creative writer Presley Rogers for a conversation about art, technology, and the future of creative expression. Bringing together artists across generations, the exchange asks how the technologies we create shape the world we inhabit—and what it means to remain human within it.</p><p><strong>Presented by ArtSpan NOLA</strong></p><p>‍</p><p><em>One Night Only! </em></p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.thebroadtheater.com/movie/metropolis-2026---with-live-musical-score-from-w8ng4ufos/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6ad651ca0984524d04618df6",
+              "6b0cea5fd57a92d24bb9e8ba",
+              "6af69932706e29624f291546",
+              "6af69923f7bb3b45c28a4699"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.05_metropolis_reimagined",
+            "slug": "no-26-12-05-metropolis-reimagined",
+            "city-name": "NOLA",
+            "category-name": "Concert + Presentation",
+            "category-link": null,
+            "venue-name": "The Broad Theater",
+            "venue-link": "https://www.thebroadtheater.com/",
+            "tags-name": [
+              "New Orleans",
+              "film screening",
+              "live score",
+              "contemporary classical",
+              "experimental classical"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0ce9573bdc21070c0e4d6d",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T03:11:19.349Z",
+          "lastUpdated": "2026-11-30T03:11:19.349Z",
+          "createdOn": "2026-11-30T03:11:19.349Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Algiers Point Holiday Bonfire & Concert featuring Robin Barnes, Royal Essence & More",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "6a8ba5e6ab3a72ddeff04774",
+            "venue": "6b0ce7f0cbbd8e3c26903f7b",
+            "start-date": "2026-12-05T20:00:00.000Z",
+            "event-time": "3PM - 7PM",
+            "event-description": "<h2>The Westbank's hottest holiday tradition!</h2><p>Each year, along the banks of the Mississippi River, a time-honored tradition is observed in Algiers– with a dash of New Orleans flavor! The Algiers Holiday Bonfire &amp; Concert is the l<strong>argest public event in Algiers and the Westbank’s hottest holiday event</strong>. As the only holiday bonfire in New Orleans, this event is both an opportunity to take part in a unique Louisiana cultural tradition and a fun, family-friendly annual community gathering.</p><p>Join us in paying tribute to Louisiana’s river parish bonfire tradition, while listening to <strong>musical performances, eating food from local vendors, and shopping from local artisans at the holiday market</strong>. However, the highlight of the event is the <strong>30-foot sculptural bonfire,</strong> designed by NOLA Burners, which is set ablaze after darkness falls on the banks of the river.<strong> Easily accessible via the Algiers ferry</strong>, and with the New Orleans’ skyline as the perfect backdrop, this event cannot be missed!</p><p>‍</p><p><strong><em>The Algiers Bonfire</em></strong> is a cherished holiday gathering that brings neighbors, families, and visitors together along the West Bank riverfront. Through music, fellowship, and the lighting of the bonfire, the celebration carries forward a tradition of community connection and shared pride. </p><p>This year’s entertainment lineup features <strong><em>Robin Barnes</em></strong>, the “Songbird of New Orleans,” and <strong><em>Royal Essence</em></strong>, among others, promising an exciting evening of live music. Attendees can also enjoy a variety of local food, arts, and crafts. </p><p>Beyond the festivities, the bonfire helps sustain AEDF’s year-round work. Funds raised support the foundation’s programming, including the <strong><em>Algiers Career and Educational Development (ACED) program. </em></strong></p><p>‍</p><p><strong>ABOUT&nbsp;NEW&nbsp;ORLEANS&nbsp;HOLIDAY&nbsp;BONFIRES&nbsp;TRADITION:&nbsp;</strong></p><p><strong><em>As a tradition begun by the Cajun settlers of southern Louisiana,</em></strong> the bonfires are intended <strong><em>to light the way for “Papa Nöel” </em></strong>during his airborne journey on Christmas Eve. While the oldest written references to the Christmas bonfire tradition are from the 1880s, this practice is thought to be far older with roots in ancient traditions found throughout Western Europe. The lighting of the bonfires still takes place on Christmas Eve in the upriver communities of St. James and St. John the Baptist Parishes.</p><p>However, New Orleanians wanting to take part in this tradition will have to drive 30-40 miles upriver on Christmas Eve. The Algiers Holiday Bonfire &amp; Concert brings a taste of this tradition downriver, and adds a touch of New Orleans flare! Rather than the traditional square structures used upriver, our bonfire’s sculptural design and the backdrop of the city skyline adds an extra element to the evening’s grand finale. In typical New Orleans fashion, this event also hosts live performances from world-class local performers!</p><p>‍</p><p><strong><em>FREE and Open to the Public of All Ages!</em></strong></p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.algierseconomic.com/algiersbonfire/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3db10d06a35758469acd07",
+              "698171062ef8be261a524683"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.05_algiers_holiday_bonfire",
+            "slug": "no-26-12-05-algiers-holiday-bonfire",
+            "city-name": "NOLA",
+            "category-name": "Festival",
+            "category-link": null,
+            "venue-name": "Algiers Point Batture",
+            "venue-link": "https://www.batture.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "soul",
+              "R&B",
+              "Free"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0ce6a3441054b609185611",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T03:02:11.163Z",
+          "lastUpdated": "2026-11-30T03:02:11.163Z",
+          "createdOn": "2026-11-30T02:59:47.789Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "NOAAM Sips & Spirits Annual Gala: Celebrating 30 Years ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "6aaf491b5dba02b8a0f90581",
+            "venue": "6b0ce6c7465490a7e32fe526",
+            "start-date": "2026-12-04T23:00:00.000Z",
+            "event-time": "6PM - 10PM",
+            "event-description": "<h3><strong>Celebrating 30 Years of Preserving Black History. Building the Next 30.</strong></h3><h4>This year, Sips &amp; Spirits is more than our annual fundraiser—it is a celebration of the New Orleans African American Museum's 30th Anniversary and a tribute to the people, partnerships, and community that have made this institution possible.</h4><h4>For one unforgettable evening, NOAAM's historic Tremé campus will come alive with music, art, storytelling, culinary experiences, cocktails, and celebration as we honor three decades of preserving Black history and imagine the future we are building together.</h4><h4>Throughout the evening, guests will experience the museum in new ways while helping support exhibitions, educational programs, preservation of our historic campus, and community engagement that ensures these stories continue for generations to come.<br></h4><h3><strong>This Year's Celebration Includes</strong></h3><ul><li>Immersive experiences throughout NOAAM's historic campus</li><li>Celebrated chefs, craft cocktails, and local flavors</li><li>Live music and cultural performances</li><li>The return of New Orleans' favorite celebrity bartenders</li><li>The launch of our 30th Anniversary Legacy Brick Campaign</li><li>Opportunities to invest in the future of NOAAM</li></ul><p>Whether you have been with us since the beginning or are discovering NOAAM for the first time, we invite you to celebrate the past, honor the present, and help light the way forward.</p><p>‍</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.noaam.org/sips",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a88ddad28354cce4ed956c7",
+              "6a3832d81051ca44000ec45e",
+              "6a5401d60e7b1cfef7fd6a81",
+              "6aa962bfe4951717245e17ea"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.04_NOAAM_Sips_Spirits",
+            "slug": "no-26-12-04-noaam-sips-spirits",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert + Presentation",
+            "category-link": null,
+            "venue-name": "New Orleans African American Museum (NOAAM)",
+            "venue-link": "https://www.noaam.org/",
+            "tags-name": [
+              "New Orleans",
+              "art",
+              "jazz",
+              "Black American Music",
+              "Louisiana Roots Music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b0c991809c989985765ba21",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
@@ -5027,6 +5279,59 @@
             "thumbnail": null,
             "name": "no_26.12.19_walker_stephen",
             "slug": "no-26-12-19-walker-stephen",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Mahogany Jazz Hall",
+            "venue-link": "https://www.instagram.com/mahoganyjazz_hall/?hl=en",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "classic jazz",
+              "swingin' jazz",
+              "Free",
+              "21+"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0c75d74c0c165a9d115c1e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-29T18:58:31.210Z",
+          "lastUpdated": "2026-11-29T18:58:31.210Z",
+          "createdOn": "2026-11-29T18:58:31.210Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Stephen Walker N'Em",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1387485d4aa63df2ceb86c",
+            "start-date": "2026-12-12T20:00:00.000Z",
+            "event-time": "3PM",
+            "event-description": "<p>New Orleans native son, trombonist Stephen Walker N'Em for two sets at 3pm. </p><p>Easy like Saturday afternoon.</p><p>‍</p><p>NO&nbsp;COVER! </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.mjhnola.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc0500a022a5481a97926",
+              "6a3dc06345e26029b72db5fc",
+              "698171062ef8be261a524683",
+              "698171062ef8be261a524681"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.12_walker_stephen",
+            "slug": "no-26-12-12-walker-stephen",
             "city-name": "NOLA",
             "category-name": "Concert",
             "category-link": null,
