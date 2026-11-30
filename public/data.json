@@ -1,12 +1,107 @@
 {
-  "fetchedAt": "2026-11-30T16:37:54.971Z",
+  "fetchedAt": "2026-11-30T20:26:34.677Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4122,
+      "itemCount": 4124,
       "items": [
+        {
+          "id": "6b0dcb295687ccf1fd233b67",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T19:14:52.130Z",
+          "lastUpdated": "2026-11-30T19:14:52.130Z",
+          "createdOn": "2026-11-30T19:14:49.694Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Pattern and Tone: African Masks, featuring Artist and Educator Amy Bryan",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2026-12-05T15:00:00.000Z",
+            "event-time": "10:00AM-12:00PM",
+            "event-description": "<p>Explore the diverse artistic traditions and symbolism of African masks, with attention to their forms, patterns, materials, and cultural purposes. Participants will design and create their own expressive mask inspired by the shapes and visual elements they discover.</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/pattern-and-tone-an-art-workshop-w-amy-bryan-inspired-by-african-masks-tickets-2003696017727?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl",
+            "tags": [
+              "6a88ddad28354cce4ed956c7",
+              "6aadad194bcfd5be44c3dd3b"
+            ],
+            "thumbnail": {
+              "fileId": "6b0dcaec2d622993478f1e8d",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b0dcaec2d622993478f1e8d_s-l1200.jpg",
+              "alt": null
+            },
+            "name": "no_26.12.05_patternandtone",
+            "slug": "no-26-12-05-patternandtone",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "art",
+              "workshop"
+            ],
+            "tags-link": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b0dca63a2ecc0ebf543e453",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-11-30T19:11:33.226Z",
+          "lastUpdated": "2026-11-30T19:11:33.226Z",
+          "createdOn": "2026-11-30T19:11:31.084Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mbongi of Drums, featuring Master Drummer Papa Titos Sompa",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2026-12-02T22:30:00.000Z",
+            "event-time": "5:30PM-7:30PM",
+            "event-description": "<p>Composer, band leader, and master Congolese drummer Papa Titos Sompa will teach Congolese language and rhythms this December, leading up to a public performance on Wed. December 16. </p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/mbongi-of-drums-featuring-papa-titos-sompa-tickets-1996746114379?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl",
+            "tags": [
+              "6a825f250ffe83c819e760a4",
+              "6acc80264b19aa9175183728",
+              "6aadad194bcfd5be44c3dd3b"
+            ],
+            "thumbnail": {
+              "fileId": "6a9f36e9b347f1ed6ac0463c",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6a9f36e9b347f1ed6ac0463c_images.jpg",
+              "alt": null
+            },
+            "name": "no_26.12.02_mbongiofdrums",
+            "slug": "no-26-12-02-mbongiofdrums",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "afrobeat",
+              "drum & bass",
+              "workshop"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b0d0d50a099c2c395cb5519",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
