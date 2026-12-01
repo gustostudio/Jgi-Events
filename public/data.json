@@ -1,12 +1,58 @@
 {
-  "fetchedAt": "2026-11-30T20:26:34.677Z",
+  "fetchedAt": "2026-12-01T09:16:15.888Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4124,
+      "itemCount": 4125,
       "items": [
+        {
+          "id": "6b0e5525ddcf46cd0481a4a5",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-01T05:03:36.063Z",
+          "lastUpdated": "2026-12-01T05:03:36.063Z",
+          "createdOn": "2026-12-01T05:03:33.672Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Pattern and Tone: Aaron Douglas, featuring Artist and Educator Amy Bryan",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2026-12-19T15:00:00.000Z",
+            "event-time": "10:00AM-12:00PM",
+            "event-description": "<p>Discover the powerful graphic style of Aaron Douglas, whose silhouettes, geometric forms, and layered compositions helped define the visual language of the Harlem Renaissance. Participants will create a bold, stylized composition inspired by his use of shape, movement, and storytelling.</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/pattern-and-tone-an-art-workshop-w-amy-bryan-inspired-by-aaron-douglas-tickets-2003696065871?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl",
+            "tags": [
+              "6a88ddad28354cce4ed956c7",
+              "6aadad194bcfd5be44c3dd3b"
+            ],
+            "thumbnail": {
+              "fileId": "6b0e54ecc164a91c9fa5a57d",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b0e54ecc164a91c9fa5a57d_images-2.jpg",
+              "alt": null
+            },
+            "name": "no_26.12.19_patternandtone",
+            "slug": "no-26-12-19-patternandtone",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "art",
+              "workshop"
+            ],
+            "tags-link": [
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b0dcb295687ccf1fd233b67",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
