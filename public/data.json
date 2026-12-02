@@ -1,12 +1,47 @@
 {
-  "fetchedAt": "2026-12-01T11:04:25.193Z",
+  "fetchedAt": "2026-12-02T07:35:56.479Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4125,
+      "itemCount": 4126,
       "items": [
+        {
+          "id": "6b0f448ede388a652f5cd75e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-01T22:39:12.549Z",
+          "lastUpdated": "2026-12-01T22:39:12.549Z",
+          "createdOn": "2026-12-01T22:05:02.380Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Devon Gates' \"Ghost Stories\"",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a36e8b4a228486a7c6db889",
+            "start-date": "2027-01-10T00:00:00.000Z",
+            "event-time": "7PM",
+            "event-description": "<p>Devon Gates is a Brooklyn-based bassist, vocalist, and composer whose work sits at the intersection of jazz, chamber music, and social storytelling. A Harvard-trained anthropologist and Berklee-sharpened improviser, Gates has worked with esteemed artists including Terri Lyne Carrington, Vijay Iyer, Jen Shyu, Nicole Mitchell, Susie Ibarra, and Sara Serpa, and performed at venues including The Jazz Gallery, the Monterey Jazz Festival, London Jazz Festival, Montreal Jazz Festival, DC Jazz Festival, Winter JazzFest, the Roulette Intermedium, and SFJazz. One of 2024's Up and Comers of the Year (The New York City Jazz Record), she was featured on bass and vocals in Terri Lyne Carrington’s newest Grammy-nominated release, We Insist 2025, a tribute to the seminal Abbey Lincoln/Max Roach recording, and is a 2026 Next Jazz Legacy Awardee. She is currently faculty at The New School, and a teaching artist for Musicambia, an NYC-based nonprofit that facilitates music education in prisons.</p><p>In this special JGI presentation, Gates presents <em>Ghost Stories</em>, an original song cycle that explores the paradox of what it means to be alive as a Black woman in a society that views marginalized bodies as invisible, or essentially already dead—as ghosts in the flesh. Also featuring dancer Victoria Awkward, the project draws from Black feminist writers such as Audre Lorde, Octavia Butler, and Toni Morrison to weave together a surrealist collection of stories from the archive and imagination on existing at the liminal edge of living and dead. Through this dynamic and interdisciplinary work, audiences are invited to challenge notions of what is perceived to be “real”, what “exists” and what does not, and how the catharsis of dealing with feeling “unalive” actually might help one feel more embodied, less alone, and better able to live authentically? </p><p><em>Presented by the&nbsp;JGI&nbsp;in collaboration with National Sawdust.</em></p><p><strong>MORE&nbsp;INFORMATION&nbsp;AND&nbsp;TICKET&nbsp;LINK&nbsp;COMING&nbsp;SOON.</strong></p>",
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": {
+              "fileId": "6b0f4c8d2446cccc693e21f2",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b0f4c8d2446cccc693e21f2_OlgaYellowStandingBasscc.webp",
+              "alt": null
+            },
+            "name": "ny_2027.01.09_jgi_devon-gates",
+            "slug": "devon-gates-ghost-stories",
+            "city-name": "NYC",
+            "feature-name": "JGI LIVE",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "651 Arts",
+            "venue-link": "https://www.eventbrite.com/o/651-arts-8027745594"
+          }
+        },
         {
           "id": "6b0e5525ddcf46cd0481a4a5",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
@@ -23491,13 +23526,13 @@
         {
           "id": "6aecb8332d1510036e2f4739",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-11-27T11:56:33.621Z",
-          "lastUpdated": "2026-11-27T11:56:33.621Z",
+          "lastPublished": "2026-12-01T18:47:39.169Z",
+          "lastUpdated": "2026-12-01T18:47:39.169Z",
           "createdOn": "2026-11-05T17:09:07.968Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Barry Ries, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
+            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
@@ -23519,13 +23554,13 @@
         {
           "id": "6aecb816e08b8b9dced57cef",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-11-27T11:56:25.937Z",
-          "lastUpdated": "2026-11-27T11:56:25.937Z",
+          "lastPublished": "2026-12-01T18:47:29.508Z",
+          "lastUpdated": "2026-12-01T18:47:29.508Z",
           "createdOn": "2026-11-05T17:08:38.696Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Barry Ries, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
+            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
@@ -23547,13 +23582,13 @@
         {
           "id": "6aecb7e2e949c151ed58c127",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-11-27T11:56:16.030Z",
-          "lastUpdated": "2026-11-27T11:56:16.030Z",
+          "lastPublished": "2026-12-01T18:47:21.855Z",
+          "lastUpdated": "2026-12-01T18:47:21.855Z",
           "createdOn": "2026-11-05T17:07:46.617Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Barry Ries, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
+            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
@@ -23575,13 +23610,13 @@
         {
           "id": "6aecb7c2fdc442dfb32976e7",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-11-27T11:56:07.317Z",
-          "lastUpdated": "2026-11-27T11:56:07.317Z",
+          "lastPublished": "2026-12-01T18:47:14.192Z",
+          "lastUpdated": "2026-12-01T18:47:14.192Z",
           "createdOn": "2026-11-05T17:07:14.275Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Barry Ries, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
+            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
@@ -23603,13 +23638,13 @@
         {
           "id": "6aecb7a73a719c6848427b05",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-11-27T11:55:54.201Z",
-          "lastUpdated": "2026-11-27T11:55:54.201Z",
+          "lastPublished": "2026-12-01T18:47:04.267Z",
+          "lastUpdated": "2026-12-01T18:47:04.267Z",
           "createdOn": "2026-11-05T17:06:47.066Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Barry Ries, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
+            "event-title": "Joe Lovano's Streams of Expressions with Steve Slagle, Ralph Lalama, George Garzone, Gary Smulyan, Glenn Drewes, Ed Neumeister, James Weidman, Cameron Brown and Otis Brown III",
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
