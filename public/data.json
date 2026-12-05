@@ -1,12 +1,58 @@
 {
-  "fetchedAt": "2026-12-05T03:43:33.191Z",
+  "fetchedAt": "2026-12-05T14:02:14.620Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4272,
+      "itemCount": 4273,
       "items": [
+        {
+          "id": "6b13b2897c5a5c361e70047a",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-05T06:43:23.495Z",
+          "lastUpdated": "2026-12-05T06:43:23.495Z",
+          "createdOn": "2026-12-05T06:43:21.177Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mbongi of Drums",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2026-12-09T22:30:00.000Z",
+            "event-time": "5:30PM-7:30PM",
+            "event-description": "<p>Bandleader and composer Papa Titos Sompa leads the Mbongi of Drums workshop series. Sompa will teach various Congolese rhythms and language.</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/mbongi-of-drums-featuring-papa-titos-sompa-tickets-1996746114379?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl",
+            "tags": [
+              "6aadad194bcfd5be44c3dd3b",
+              "6af68afd6fac8ba4b2ed3d9e"
+            ],
+            "thumbnail": {
+              "fileId": "6a9f36e9b347f1ed6ac0463c",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6a9f36e9b347f1ed6ac0463c_images.jpg",
+              "alt": null
+            },
+            "name": "no_261209_mbongiofdrums",
+            "slug": "no-261209-mbongiofdrums",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "workshop",
+              "folk music"
+            ],
+            "tags-link": [
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b1311edc07090671171b1d1",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
