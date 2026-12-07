@@ -1,12 +1,1855 @@
 {
-  "fetchedAt": "2026-12-07T16:41:45.756Z",
+  "fetchedAt": "2026-12-07T20:56:16.671Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4369,
+      "itemCount": 4427,
       "items": [
+        {
+          "id": "6b16f9e8c15b0af68d4362d6",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:29:51.005Z",
+          "lastUpdated": "2026-12-07T18:29:51.005Z",
+          "createdOn": "2026-12-07T18:24:40.650Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mbongi of Drums: A Public Performance",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "6aaf491b5dba02b8a0f90581",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2026-12-16T22:30:00.000Z",
+            "event-time": "5:30PM-7:30PM",
+            "event-description": "<p>JGI New Orleans is proud to present the culminating performance of Papa Titos’ <em>Mbongi of Drums</em> workshop where he shared Congolese rhythms, traditions, and songs.</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/jgi-new-orleans-presents-mbongi-of-drums-a-public-performance-tickets-2006077123679?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl",
+            "tags": [
+              "6a825f250ffe83c819e760a4",
+              "6af68afd6fac8ba4b2ed3d9e",
+              "6af68ace3cb699bffd571110",
+              "6acc80264b19aa9175183728",
+              "6a99b454e0028cebca3710f5"
+            ],
+            "thumbnail": {
+              "fileId": "6b16fb1ad2a46c7686e0af0c",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b16fb1ad2a46c7686e0af0c_Monumental%20Change_%20Public%20Memory%20and%20the%20Imagination%20in%20Richmond%2C%20VA%20and%20New%20Orleans%2C%20LA.png",
+              "alt": null
+            },
+            "name": "no_261216_mbongiofdrums",
+            "slug": "no-261216-mbongiofdrums",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Concert + Presentation",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "afrobeat",
+              "folk music",
+              "improvised music",
+              "drum & bass",
+              "Free food"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f7b67bd620713af3f7f3",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:15:22.667Z",
+          "lastUpdated": "2026-12-07T18:15:22.667Z",
+          "createdOn": "2026-12-07T18:15:18.457Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Stephan Crump’s Otherlands Trio with Darius Jones and Eric McPherson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cd230298f7a56a1931af1",
+            "start-date": "2026-12-19T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.12.18_crump",
+            "slug": "ny-26-12-18-crump",
+            "city-name": "NYC",
+            "venue-name": "Seeds::Brooklyn",
+            "venue-link": "https://www.seedsbrooklyn.org/"
+          }
+        },
+        {
+          "id": "6b16f7825969a0ae688cfd20",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:14:29.814Z",
+          "lastUpdated": "2026-12-07T18:14:29.814Z",
+          "createdOn": "2026-12-07T18:14:26.883Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Stephan Crump’s Otherlands Trio with Darius Jones and Eric McPherson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cd230298f7a56a1931af1",
+            "start-date": "2026-12-18T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.12.17_crump",
+            "slug": "ny-26-12-17-crump",
+            "city-name": "NYC",
+            "venue-name": "Seeds::Brooklyn",
+            "venue-link": "https://www.seedsbrooklyn.org/"
+          }
+        },
+        {
+          "id": "6b16f765ab74119b6bec4a06",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:14:02.790Z",
+          "lastUpdated": "2026-12-07T18:14:02.790Z",
+          "createdOn": "2026-12-07T18:13:57.942Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Stephan Crump’s Otherlands Trio with Darius Jones and Eric McPherson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cd230298f7a56a1931af1",
+            "start-date": "2026-12-17T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.12.16_crump",
+            "slug": "ny-26-12-16-crump",
+            "city-name": "NYC",
+            "venue-name": "Seeds::Brooklyn",
+            "venue-link": "https://www.seedsbrooklyn.org/"
+          }
+        },
+        {
+          "id": "6b16f68825b2bc70a4332ff2",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:10:18.730Z",
+          "lastUpdated": "2026-12-07T18:10:18.730Z",
+          "createdOn": "2026-12-07T18:10:16.537Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mark Turner Quintet: 'Autobiography of an Ex-Colored Man' with Jason Palmer, David Virelles, Matt Brewer and Nasheet Waits",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-03-01T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.28_turner",
+            "slug": "ny-27-02-28-turner",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f67acac7917e4404c8be",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:10:04.244Z",
+          "lastUpdated": "2026-12-07T18:10:04.244Z",
+          "createdOn": "2026-12-07T18:10:02.198Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mark Turner Quintet: 'Autobiography of an Ex-Colored Man' with Jason Palmer, David Virelles, Matt Brewer and Nasheet Waits",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-28T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.27_turner",
+            "slug": "ny-27-02-27-turner",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f65c9958a2699037cd74",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:09:35.330Z",
+          "lastUpdated": "2026-12-07T18:09:35.330Z",
+          "createdOn": "2026-12-07T18:09:32.828Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mark Turner Quintet: 'Autobiography of an Ex-Colored Man' with Jason Palmer, David Virelles, Matt Brewer and Nasheet Waits",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-27T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.26_turner",
+            "slug": "ny-27-02-26-turner",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f6399f1230ad5eec94b2",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:09:14.328Z",
+          "lastUpdated": "2026-12-07T18:09:14.328Z",
+          "createdOn": "2026-12-07T18:08:57.470Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mark Turner Quintet: 'Autobiography of an Ex-Colored Man' with Jason Palmer, David Virelles, Matt Brewer and Nasheet Waits",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-26T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.25_turner",
+            "slug": "ny-27-02-25-turner",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f6262c4fac6e62875daa",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:08:42.337Z",
+          "lastUpdated": "2026-12-07T18:08:42.337Z",
+          "createdOn": "2026-12-07T18:08:38.824Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mark Turner Quintet: 'Autobiography of an Ex-Colored Man' with Jason Palmer, David Virelles, Matt Brewer and Nasheet Waits",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-25T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.24_turner",
+            "slug": "ny-27-02-24-turner",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f61571d24ed5bbd2939a",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:08:23.077Z",
+          "lastUpdated": "2026-12-07T18:08:23.077Z",
+          "createdOn": "2026-12-07T18:08:21.034Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Mark Turner Quintet: 'Autobiography of an Ex-Colored Man' with Jason Palmer, David Virelles, Matt Brewer and Nasheet Waits",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-24T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.23_turner",
+            "slug": "ny-27-02-23-turner",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f5b412fccfac46b5d698",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:06:46.725Z",
+          "lastUpdated": "2026-12-07T18:06:46.725Z",
+          "createdOn": "2026-12-07T18:06:44.049Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Peter Bernstein Quartet with Aaron Goldberg, Peter Washington and Billy Drummond",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-22T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.21_bernstein_peter",
+            "slug": "ny-27-02-21-bernstein-peter",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f5a6966a4c880e4b3e31",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:06:32.047Z",
+          "lastUpdated": "2026-12-07T18:06:32.047Z",
+          "createdOn": "2026-12-07T18:06:30.207Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Peter Bernstein Quartet with Aaron Goldberg, Peter Washington and Billy Drummond",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-21T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.20_bernstein_peter",
+            "slug": "ny-27-02-20-bernstein-peter",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f58e7f09b03107b3ef37",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:06:10.577Z",
+          "lastUpdated": "2026-12-07T18:06:10.577Z",
+          "createdOn": "2026-12-07T18:06:06.303Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Peter Bernstein Quartet with Aaron Goldberg, Peter Washington and Billy Drummond",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-20T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.19_bernstein_peter",
+            "slug": "ny-27-02-19-bernstein-peter",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f5771f041e9faf629ee4",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:05:45.109Z",
+          "lastUpdated": "2026-12-07T18:05:45.109Z",
+          "createdOn": "2026-12-07T18:05:43.020Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Peter Bernstein Quartet with Aaron Goldberg, Peter Washington and Billy Drummond",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-19T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.18_bernstein_peter",
+            "slug": "ny-27-02-18-bernstein-peter",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f53f5435959205003efa",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:05:11.579Z",
+          "lastUpdated": "2026-12-07T18:05:11.579Z",
+          "createdOn": "2026-12-07T18:04:47.195Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Peter Bernstein Quartet with Aaron Goldberg, Peter Washington and Billy Drummond",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-18T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.17_bernstein_peter",
+            "slug": "ny-27-02-17-bernstein-peter",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f53134859c8c97e8ad72",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:05:25.605Z",
+          "lastUpdated": "2026-12-07T18:05:25.605Z",
+          "createdOn": "2026-12-07T18:04:33.229Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Peter Bernstein Quartet with Aaron Goldberg, Peter Washington and Billy Drummond",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-17T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.16_bernstein_peter",
+            "slug": "ny-27-02-16-bernstein-peter",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f4fe30b0b03484d0740b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:03:44.754Z",
+          "lastUpdated": "2026-12-07T18:03:44.754Z",
+          "createdOn": "2026-12-07T18:03:42.929Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Wycliffe Gordon and his International All Stars with Adrian Cunningham, Ehud Asherie, Yasushi Nakamura and Alvin Atkinson Jr.",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-15T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.14_gordon",
+            "slug": "ny-27-02-14-gordon",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f4ed71d24ed5bbd21db2",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:03:28.598Z",
+          "lastUpdated": "2026-12-07T18:03:28.598Z",
+          "createdOn": "2026-12-07T18:03:25.154Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Wycliffe Gordon and his International All Stars with Adrian Cunningham, Ehud Asherie, Yasushi Nakamura and Alvin Atkinson Jr.",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-14T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.13_gordon",
+            "slug": "ny-27-02-13-gordon",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f4dc960fed9955f9b96c",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:03:11.024Z",
+          "lastUpdated": "2026-12-07T18:03:11.024Z",
+          "createdOn": "2026-12-07T18:03:08.096Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Wycliffe Gordon and his International All Stars with Adrian Cunningham, Ehud Asherie, Yasushi Nakamura and Alvin Atkinson Jr.",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-13T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.12_gordon",
+            "slug": "ny-27-02-12-gordon",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f4c6c2a1f8a47188c588",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:02:48.880Z",
+          "lastUpdated": "2026-12-07T18:02:48.880Z",
+          "createdOn": "2026-12-07T18:02:46.985Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Wycliffe Gordon and his International All Stars with Adrian Cunningham, Ehud Asherie, Yasushi Nakamura and Alvin Atkinson Jr.",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-12T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.11_gordon",
+            "slug": "ny-27-02-11-gordon",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f4b530b0b03484d05ab4",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:02:31.234Z",
+          "lastUpdated": "2026-12-07T18:02:31.234Z",
+          "createdOn": "2026-12-07T18:02:29.046Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Wycliffe Gordon and his International All Stars with Adrian Cunningham, Ehud Asherie, Yasushi Nakamura and Alvin Atkinson Jr.",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-11T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.10_gordon",
+            "slug": "ny-27-02-10-gordon",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f4a2dd687364f44ba9f1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:02:12.332Z",
+          "lastUpdated": "2026-12-07T18:02:12.332Z",
+          "createdOn": "2026-12-07T18:02:10.102Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Wycliffe Gordon and his International All Stars with Adrian Cunningham, Ehud Asherie, Yasushi Nakamura and Alvin Atkinson Jr.",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-10T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.09_gordon",
+            "slug": "ny-27-02-09-gordon",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f3bf62ffb81ce832b337",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:59:27.235Z",
+          "lastUpdated": "2026-12-07T17:59:27.235Z",
+          "createdOn": "2026-12-07T17:58:23.670Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-03T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.02_vanguard",
+            "slug": "ny-27-02-02-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f3abac49987c00b3e179",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:59:37.743Z",
+          "lastUpdated": "2026-12-07T17:59:37.743Z",
+          "createdOn": "2026-12-07T17:58:03.596Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-04T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.03_vanguard",
+            "slug": "ny-27-02-03-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f39b370db6d12e1bfb29",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:59:48.626Z",
+          "lastUpdated": "2026-12-07T17:59:48.626Z",
+          "createdOn": "2026-12-07T17:57:47.340Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-05T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.04_vanguard",
+            "slug": "ny-27-02-04-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f388163875c20c0cdd6b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:59:58.145Z",
+          "lastUpdated": "2026-12-07T17:59:58.145Z",
+          "createdOn": "2026-12-07T17:57:28.918Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-08T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.07_vanguard",
+            "slug": "ny-27-02-07-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f373370db6d12e1beb6f",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:00:46.614Z",
+          "lastUpdated": "2026-12-07T18:00:46.614Z",
+          "createdOn": "2026-12-07T17:57:06.984Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-07T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.06_vanguard",
+            "slug": "ny-27-02-06-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f363966a4c880e4a94a5",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T18:00:57.143Z",
+          "lastUpdated": "2026-12-07T18:00:57.143Z",
+          "createdOn": "2026-12-07T17:56:51.554Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-06T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_27.02.05_vanguard",
+            "slug": "ny-27-02-05-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16f2b02c4fac6e6285f3a2",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:53:54.280Z",
+          "lastUpdated": "2026-12-07T17:53:54.280Z",
+          "createdOn": "2026-12-07T17:53:52.378Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Fred Hersch with Thomas Morgan and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-02-01T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.31_hersch",
+            "slug": "ny-26-01-31-hersch",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f2900fe1909a325dd2ab",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:53:24.979Z",
+          "lastUpdated": "2026-12-07T17:53:24.979Z",
+          "createdOn": "2026-12-07T17:53:20.100Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Fred Hersch with Thomas Morgan and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-31T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.30_hersch",
+            "slug": "ny-26-01-30-hersch",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f27ac2a1f8a47187edb8",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:53:38.104Z",
+          "lastUpdated": "2026-12-07T17:53:38.104Z",
+          "createdOn": "2026-12-07T17:52:58.140Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Fred Hersch with Thomas Morgan and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-30T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.29_hersch",
+            "slug": "ny-26-01-29-hersch",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f26d370db6d12e1bab86",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:52:47.680Z",
+          "lastUpdated": "2026-12-07T17:52:47.680Z",
+          "createdOn": "2026-12-07T17:52:45.605Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Fred Hersch with Thomas Morgan and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-29T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.28_hersch",
+            "slug": "ny-26-01-28-hersch",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f25d919c3fe6daa63ef1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:52:31.099Z",
+          "lastUpdated": "2026-12-07T17:52:31.099Z",
+          "createdOn": "2026-12-07T17:52:29.630Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Fred Hersch with Thomas Morgan and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-28T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.27_hersch",
+            "slug": "ny-26-01-27-hersch",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f24af739e11f9be945ac",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:52:12.571Z",
+          "lastUpdated": "2026-12-07T17:52:12.571Z",
+          "createdOn": "2026-12-07T17:52:10.521Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Fred Hersch with Thomas Morgan and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-27T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.26_hersch",
+            "slug": "ny-26-01-26-hersch",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f21b0c3ef6a8c2ed6e6b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:51:25.951Z",
+          "lastUpdated": "2026-12-07T17:51:25.951Z",
+          "createdOn": "2026-12-07T17:51:23.173Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Martin with Mark Turner, Kevin Hays and Joe Dyson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-25T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.24_martin",
+            "slug": "ny-26-01-24-martin",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f20aab74119b6bea0609",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:51:08.450Z",
+          "lastUpdated": "2026-12-07T17:51:08.450Z",
+          "createdOn": "2026-12-07T17:51:06.121Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Martin with Mark Turner, Kevin Hays and Joe Dyson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-24T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.23_martin",
+            "slug": "ny-26-01-23-martin",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f1f8960fed9955f82e27",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:50:53.291Z",
+          "lastUpdated": "2026-12-07T17:50:53.291Z",
+          "createdOn": "2026-12-07T17:50:48.205Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Martin with Mark Turner, Kevin Hays and Joe Dyson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-23T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.22_martin",
+            "slug": "ny-26-01-22-martin",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f1d718c0a8095124e48c",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:50:17.005Z",
+          "lastUpdated": "2026-12-07T17:50:17.005Z",
+          "createdOn": "2026-12-07T17:50:15.420Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Marcus Gilmore’s 'Patience'",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-22T00:00:00.000Z",
+            "event-time": "7 & 9PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.21_gilmore",
+            "slug": "ny-26-01-21-gilmore",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16f1c60c3ef6a8c2ed43ff",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:50:01.674Z",
+          "lastUpdated": "2026-12-07T17:50:01.674Z",
+          "createdOn": "2026-12-07T17:49:58.795Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Marcus Gilmore’s 'Patience'",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-21T00:00:00.000Z",
+            "event-time": "7 & 9PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.20_gilmore",
+            "slug": "ny-26-01-20-gilmore",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16ec271ebd8dcf69561893",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:26:01.557Z",
+          "lastUpdated": "2026-12-07T17:26:01.557Z",
+          "createdOn": "2026-12-07T17:25:59.718Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Martin with Mark Turner, Kevin Hays and Joe Dyson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-22T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.21_martin",
+            "slug": "ny-26-01-21-martin",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16ebdbaefde8e62c144919",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:26:11.648Z",
+          "lastUpdated": "2026-12-07T17:26:11.648Z",
+          "createdOn": "2026-12-07T17:24:43.370Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Martin with Mark Turner, Kevin Hays and Joe Dyson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-21T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.20_martin",
+            "slug": "ny-26-01-20-martin",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16ebb3e47a1c9d122c7d20",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:26:25.292Z",
+          "lastUpdated": "2026-12-07T17:26:25.292Z",
+          "createdOn": "2026-12-07T17:24:03.881Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Martin with Mark Turner, Kevin Hays and Joe Dyson",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-20T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.19_martin",
+            "slug": "ny-26-01-19-martin",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16eb9244624b9a22007d69",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:26:41.491Z",
+          "lastUpdated": "2026-12-07T17:26:41.491Z",
+          "createdOn": "2026-12-07T17:23:30.278Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kris Davis Trio with Robert Hurst and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-18T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.17_davis",
+            "slug": "ny-26-01-17-davis",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16eb81aefde8e62c14342c",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:26:50.645Z",
+          "lastUpdated": "2026-12-07T17:26:50.645Z",
+          "createdOn": "2026-12-07T17:23:13.556Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kris Davis Trio with Robert Hurst and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-17T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.16_davis",
+            "slug": "ny-26-01-16-davis",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16eb73324c6e85f525f42e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:27:03.822Z",
+          "lastUpdated": "2026-12-07T17:27:03.822Z",
+          "createdOn": "2026-12-07T17:22:59.423Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kris Davis Trio with Robert Hurst and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-16T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.15_davis",
+            "slug": "ny-26-01-15-davis",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16eb60ccd6a7eff2708f6d",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:27:11.061Z",
+          "lastUpdated": "2026-12-07T17:27:11.061Z",
+          "createdOn": "2026-12-07T17:22:40.564Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kris Davis Trio with Robert Hurst and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-15T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.14_davis",
+            "slug": "ny-26-01-14-davis",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16eb20b3bbcfc140db5cfc",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:27:18.340Z",
+          "lastUpdated": "2026-12-07T17:27:18.340Z",
+          "createdOn": "2026-12-07T17:21:36.914Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kris Davis Trio with Robert Hurst and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-14T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.13_davis",
+            "slug": "ny-26-01-13-davis",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16ead7f34bb76eb6c2e151",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:27:30.042Z",
+          "lastUpdated": "2026-12-07T17:27:30.042Z",
+          "createdOn": "2026-12-07T17:20:23.709Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kris Davis Trio with Robert Hurst and Johnathan Blake",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2027-01-13T01:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.12_davis",
+            "slug": "ny-26-01-12-davis",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/"
+          }
+        },
+        {
+          "id": "6b16ea20f34bb76eb6c23ee4",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:17:24.313Z",
+          "lastUpdated": "2026-12-07T17:17:24.313Z",
+          "createdOn": "2026-12-07T17:17:20.993Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Dan Weiss, Peter Evans, Patricia Brennan and Miles Okazaki",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a44a4397db284ef146de9bb",
+            "start-date": "2027-01-12T00:30:00.000Z",
+            "event-time": "7:30 & 9PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.01.11_weiss",
+            "slug": "ny-26-01-11-weiss",
+            "city-name": "NYC",
+            "venue-name": "Close Up",
+            "venue-link": "https://www.closeupnyc.com/"
+          }
+        },
+        {
+          "id": "6b16e954621e4aac4c72cb59",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:15:10.189Z",
+          "lastUpdated": "2026-12-07T17:15:10.189Z",
+          "createdOn": "2026-12-07T17:13:56.231Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lesley Mok, Eliana Fishbeyn and Henry Fraser",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-28T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.27_mok",
+            "slug": "ny-26-02-27-mok",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e9329c4d0b337ee9fb2b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:13:24.063Z",
+          "lastUpdated": "2026-12-07T17:13:24.063Z",
+          "createdOn": "2026-12-07T17:13:22.232Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lesley Mok and Samantha Kochis",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-27T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.26_mok",
+            "slug": "ny-26-02-26-mok",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e9159ef4aa165286a40c",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:13:00.529Z",
+          "lastUpdated": "2026-12-07T17:13:00.529Z",
+          "createdOn": "2026-12-07T17:12:53.567Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lesley Mok",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-26T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.25_mok",
+            "slug": "ny-26-02-25-mok",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e8ff9bec8f9bd1fcdf93",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:12:34.333Z",
+          "lastUpdated": "2026-12-07T17:12:34.333Z",
+          "createdOn": "2026-12-07T17:12:31.619Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lesley Mok, Tomeka Reid and Yvonne Rogers",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-25T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.24_mok",
+            "slug": "ny-26-02-24-mok",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e8d47dc087ef916c5dd1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:11:49.591Z",
+          "lastUpdated": "2026-12-07T17:11:49.591Z",
+          "createdOn": "2026-12-07T17:11:48.125Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Penumbra III: Elias Stemeseder with special guest",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-21T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.20_penumbra_iii",
+            "slug": "ny-26-02-20-penumbra-iii",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e899ccd6a7eff26f6a90",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:10:52.043Z",
+          "lastUpdated": "2026-12-07T17:10:52.043Z",
+          "createdOn": "2026-12-07T17:10:49.662Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Elias Stemeseder and Craig Taborn",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-20T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.19_stemeseder",
+            "slug": "ny-26-02-19-stemeseder",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e8778e1859f0c5ead96d",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:10:17.728Z",
+          "lastUpdated": "2026-12-07T17:10:17.728Z",
+          "createdOn": "2026-12-07T17:10:15.619Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Elias Stemeseder Compositions for Duo with Peter Evans",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-19T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.18_stemeseder",
+            "slug": "ny-26-02-18-stemeseder",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e841d65a35208e5ca8e9",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:09:24.347Z",
+          "lastUpdated": "2026-12-07T17:09:24.347Z",
+          "createdOn": "2026-12-07T17:09:21.400Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Elias Stemeseder and Layale Chaker",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-18T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.17_stemeseder",
+            "slug": "ny-26-02-17-stemeseder",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
+        {
+          "id": "6b16e80449bf206df85b92d1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T17:08:22.820Z",
+          "lastUpdated": "2026-12-07T17:08:22.820Z",
+          "createdOn": "2026-12-07T17:08:20.942Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "María Grand, Akili Bradley, Devon Gates and Eliza Salem",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2cf52050fbd110a6fc6e96",
+            "start-date": "2027-02-14T01:30:00.000Z",
+            "event-time": "8:30PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_26.02.13_grand",
+            "slug": "ny-26-02-13-grand",
+            "city-name": "NYC",
+            "venue-name": "The Stone",
+            "venue-link": "http://thestonenyc.com/"
+          }
+        },
         {
           "id": "6b16d8d6b40ee10d6ce70500",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
@@ -150,8 +1993,8 @@
         {
           "id": "6b16d4b11b2a2e032fed3b4e",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-07T15:45:55.527Z",
-          "lastUpdated": "2026-12-07T15:45:55.527Z",
+          "lastPublished": "2026-12-07T17:16:21.919Z",
+          "lastUpdated": "2026-12-07T17:16:21.919Z",
           "createdOn": "2026-12-07T15:45:53.712Z",
           "isArchived": false,
           "isDraft": false,
@@ -168,8 +2011,8 @@
             "button-link": null,
             "tags": null,
             "thumbnail": null,
-            "name": "ny_26.01.29_rothenberg Copy",
-            "slug": "ny-26-01-29-rothenberg-copy",
+            "name": "ny_26.01.29_rothenberg",
+            "slug": "ny-26-01-29-rothenberg",
             "city-name": "NYC",
             "venue-name": "The Stone",
             "venue-link": "http://thestonenyc.com/"
@@ -8598,8 +10441,8 @@
         {
           "id": "6b105e167b8ffcc831cb5684",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-02T18:06:21.667Z",
-          "lastUpdated": "2026-12-02T18:06:21.667Z",
+          "lastPublished": "2026-12-07T17:55:08.253Z",
+          "lastUpdated": "2026-12-07T17:55:08.253Z",
           "createdOn": "2026-12-02T18:06:14.394Z",
           "isArchived": false,
           "isDraft": false,
@@ -8609,7 +10452,7 @@
             "feature": null,
             "category": null,
             "venue": "6a03014bbcf5f188daa1d2c7",
-            "start-date": "2026-01-26T01:00:00.000Z",
+            "start-date": "2027-01-26T01:00:00.000Z",
             "event-time": "8 & 10PM",
             "event-description": null,
             "button-text": "Buy tickets",
@@ -8618,8 +10461,8 @@
               "6a2d488e1ac36d393480cfab"
             ],
             "thumbnail": null,
-            "name": "ny_26.01.25_vanguard",
-            "slug": "ny-26-01-25-vanguard",
+            "name": "ny_27.01.25_vanguard",
+            "slug": "ny-27-01-25-vanguard",
             "city-name": "NYC",
             "venue-name": "Village Vanguard",
             "venue-link": "https://villagevanguard.com/",
@@ -8634,8 +10477,8 @@
         {
           "id": "6b105e02711ec1a744aa12c8",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-02T18:05:59.708Z",
-          "lastUpdated": "2026-12-02T18:05:59.708Z",
+          "lastPublished": "2026-12-07T17:55:41.379Z",
+          "lastUpdated": "2026-12-07T17:55:41.379Z",
           "createdOn": "2026-12-02T18:05:54.927Z",
           "isArchived": false,
           "isDraft": false,
@@ -8645,7 +10488,7 @@
             "feature": null,
             "category": null,
             "venue": "6a03014bbcf5f188daa1d2c7",
-            "start-date": "2026-01-19T01:00:00.000Z",
+            "start-date": "2027-01-19T01:00:00.000Z",
             "event-time": "8 & 10PM",
             "event-description": null,
             "button-text": "Buy tickets",
@@ -8654,8 +10497,8 @@
               "6a2d488e1ac36d393480cfab"
             ],
             "thumbnail": null,
-            "name": "ny_26.01.18_vanguard",
-            "slug": "ny-26-01-18-vanguard",
+            "name": "ny_27.01.18_vanguard",
+            "slug": "ny-27-01-18-vanguard",
             "city-name": "NYC",
             "venue-name": "Village Vanguard",
             "venue-link": "https://villagevanguard.com/",
@@ -8670,8 +10513,8 @@
         {
           "id": "6b105de14b9d3c87984e2db5",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-02T18:05:24.472Z",
-          "lastUpdated": "2026-12-02T18:05:24.472Z",
+          "lastPublished": "2026-12-07T17:55:34.731Z",
+          "lastUpdated": "2026-12-07T17:55:34.731Z",
           "createdOn": "2026-12-02T18:05:21.165Z",
           "isArchived": false,
           "isDraft": false,
@@ -8681,7 +10524,7 @@
             "feature": null,
             "category": null,
             "venue": "6a03014bbcf5f188daa1d2c7",
-            "start-date": "2026-01-12T01:00:00.000Z",
+            "start-date": "2027-01-12T01:00:00.000Z",
             "event-time": "8 & 10PM",
             "event-description": null,
             "button-text": "Buy tickets",
@@ -8690,8 +10533,8 @@
               "6a2d488e1ac36d393480cfab"
             ],
             "thumbnail": null,
-            "name": "ny_26.01.11_vanguard",
-            "slug": "ny-26-01-11-vanguard",
+            "name": "ny_27.01.11_vanguard",
+            "slug": "ny-27-01-11-vanguard",
             "city-name": "NYC",
             "venue-name": "Village Vanguard",
             "venue-link": "https://villagevanguard.com/",
@@ -9298,8 +11141,8 @@
         {
           "id": "6b0f448ede388a652f5cd75e",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-01T22:39:12.549Z",
-          "lastUpdated": "2026-12-01T22:39:12.549Z",
+          "lastPublished": "2026-12-07T19:15:45.318Z",
+          "lastUpdated": "2026-12-07T19:15:45.318Z",
           "createdOn": "2026-12-01T22:05:02.380Z",
           "isArchived": false,
           "isDraft": false,
@@ -9311,7 +11154,7 @@
             "venue": "6a36e8b4a228486a7c6db889",
             "start-date": "2027-01-10T00:00:00.000Z",
             "event-time": "7PM",
-            "event-description": "<p>Devon Gates is a Brooklyn-based bassist, vocalist, and composer whose work sits at the intersection of jazz, chamber music, and social storytelling. A Harvard-trained anthropologist and Berklee-sharpened improviser, Gates has worked with esteemed artists including Terri Lyne Carrington, Vijay Iyer, Jen Shyu, Nicole Mitchell, Susie Ibarra, and Sara Serpa, and performed at venues including The Jazz Gallery, the Monterey Jazz Festival, London Jazz Festival, Montreal Jazz Festival, DC Jazz Festival, Winter JazzFest, the Roulette Intermedium, and SFJazz. One of 2024's Up and Comers of the Year (The New York City Jazz Record), she was featured on bass and vocals in Terri Lyne Carrington’s newest Grammy-nominated release, We Insist 2025, a tribute to the seminal Abbey Lincoln/Max Roach recording, and is a 2026 Next Jazz Legacy Awardee. She is currently faculty at The New School, and a teaching artist for Musicambia, an NYC-based nonprofit that facilitates music education in prisons.</p><p>In this special JGI presentation, Gates presents <em>Ghost Stories</em>, an original song cycle that explores the paradox of what it means to be alive as a Black woman in a society that views marginalized bodies as invisible, or essentially already dead—as ghosts in the flesh. Also featuring dancer Victoria Awkward, the project draws from Black feminist writers such as Audre Lorde, Octavia Butler, and Toni Morrison to weave together a surrealist collection of stories from the archive and imagination on existing at the liminal edge of living and dead. Through this dynamic and interdisciplinary work, audiences are invited to challenge notions of what is perceived to be “real”, what “exists” and what does not, and how the catharsis of dealing with feeling “unalive” actually might help one feel more embodied, less alone, and better able to live authentically? </p><p><em>Presented by the&nbsp;JGI&nbsp;in collaboration with National Sawdust.</em></p><p><strong>MORE&nbsp;INFORMATION&nbsp;AND&nbsp;TICKET&nbsp;LINK&nbsp;COMING&nbsp;SOON.</strong></p>",
+            "event-description": "<p>Devon Gates is a Brooklyn-based bassist, vocalist, and composer whose work sits at the intersection of jazz, chamber music, and social storytelling. A Harvard-trained anthropologist and Berklee-sharpened improviser, Gates has worked with esteemed artists including Terri Lyne Carrington, Vijay Iyer, Jen Shyu, Nicole Mitchell, Susie Ibarra, and Sara Serpa, and performed at venues including The Jazz Gallery, the Monterey Jazz Festival, London Jazz Festival, Montreal Jazz Festival, DC Jazz Festival, Winter JazzFest, the Roulette Intermedium, and SFJazz. One of 2024's Up and Comers of the Year (The New York City Jazz Record), she was featured on bass and vocals in Terri Lyne Carrington’s newest Grammy-nominated release, We Insist 2025, a tribute to the seminal Abbey Lincoln/Max Roach recording, and is a 2026 Next Jazz Legacy Awardee. She is currently faculty at The New School, and a teaching artist for Musicambia, an NYC-based nonprofit that facilitates music education in prisons.</p><p>In this special JGI presentation, Gates presents <em>Ghost Stories</em>, an original song cycle that explores the paradox of what it means to be alive as a Black woman in a society that views marginalized bodies as invisible, or essentially already dead—as ghosts in the flesh. Also featuring dancer Victoria Awkward, the project draws from Black feminist writers such as Audre Lorde, Octavia Butler, and Toni Morrison to weave together a surrealist collection of stories from the archive and imagination on existing at the liminal edge of living and dead. Through this dynamic and interdisciplinary work, audiences are invited to challenge notions of what is perceived to be “real”, what “exists” and what does not, and how the catharsis of dealing with feeling “unalive” actually might help one feel more embodied, less alone, and better able to live authentically? </p><p><em>Presented by the&nbsp;JGI&nbsp;in collaboration with 651 Arts.</em></p><p><strong>MORE&nbsp;INFORMATION&nbsp;AND&nbsp;TICKET&nbsp;LINK&nbsp;COMING&nbsp;SOON.</strong></p>",
             "button-text": null,
             "button-link": null,
             "tags": null,
