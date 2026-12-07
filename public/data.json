@@ -1,12 +1,260 @@
 {
-  "fetchedAt": "2026-12-07T01:45:46.123Z",
+  "fetchedAt": "2026-12-07T03:42:49.828Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4342,
+      "itemCount": 4348,
       "items": [
+        {
+          "id": "6b16264a5f7d9ec6ef577978",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T03:21:46.206Z",
+          "lastUpdated": "2026-12-07T03:21:46.206Z",
+          "createdOn": "2026-12-07T03:21:46.206Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Cumbiafest feat. El Dusty & The Homies plus DJ Santero",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "6a8ba5e6ab3a72ddeff04774",
+            "venue": "6aebd42a9424f15c281f85e1",
+            "start-date": "2026-12-12T23:00:00.000Z",
+            "event-time": "6PM - 9PM",
+            "event-description": "<p>From the creators of Krewe de Mayahuel, the organization behind New Orleans' annual Día de los Muertos celebration and a strong advocate for Hispanic culture and representation in our city, comes CumbiaFest 2026! </p><p>CumbiaFest is a FREE, family-friendly event celebrating the rich cultural heritage of cumbia and its extraordinary ability to bring people together, with a mission to strengthen connections between the Hispanic, African American, and greater New Orleans communities through music, dance, and shared cultural experiences. </p><p>Building on our commitment to cultural representation and community engagement, we aim to establish CumbiaFest as another meaningful cultural tradition in New Orleans. </p><p>‍</p><p>Presented by Digital Latino Media, Cumbiafest brings the community together through the sounds and traditions of Latin America and New Orleans, celebrating the powerful connections between our cultures and our music.</p><p>El Dusty &amp; the Homies are from Corpus Christi, Texas also known as Cumbia City. Featuring Dusty Oliveira, El Dusty, on the mixer and console; Angelito on the congas and samples; CQ the Drummer on percussion and the drum machine. This program will also feature a DJ set by Santero.</p><p>Admission to Cumbiafest is FREE. This is a family-friendly celebration of Latin music, culture and community.</p>",
+            "button-text": "DETAILS",
+            "button-link": "https://nolajazzmuseum.org/events/2026/10/10/cumbiafest",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a540987d67bd0afe991ec0d",
+              "6af690b23cb699bffd58565b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.12_cumbiafest_nojm",
+            "slug": "no-26-12-12-cumbiafest-nojm",
+            "city-name": "NOLA",
+            "category-name": "Festival",
+            "category-link": null,
+            "venue-name": "New Orleans Jazz Museum",
+            "venue-link": "https://nolajazzmuseum.org/",
+            "tags-name": [
+              "New Orleans",
+              "!Cumbia!",
+              "Festival"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b16251208f52bb3407f7ec9",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T03:16:34.766Z",
+          "lastUpdated": "2026-12-07T03:16:34.766Z",
+          "createdOn": "2026-12-07T03:16:34.766Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lafitte Greenway SUPERNOVA Festival & Holiday Market feat. Robin Barnes & The Fiyabirds, Sirocco Brass, The Desert Nudes, More",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "6a8ba5e6ab3a72ddeff04774",
+            "venue": "6b162107e15bef6f9c1e1e41",
+            "start-date": "2026-12-12T22:00:00.000Z",
+            "event-time": "5PM - 9PM (FREE)",
+            "event-description": "<p><strong>Doors 5pm | Music 6-9pm | </strong>Greenway Supernova is a festival of community connection, artistic celebration, and neighborhood vitality. This <strong>free</strong> light art and music experience transforms the Greenway Plaza and Greenway Station into a canvas of creativity and joy, bringing together thousands of neighbors for an unforgettable end-of-year celebration. </p><p>Enjoy light art installations by local artists all along the plaza and station, Holiday shopping from local New Orleans vendors, plus food and drinks, and Live Music! </p><p><strong>Entertainment Lineup for December 11th:</strong> </p><p><strong>6pm:</strong> The&nbsp;Desert Nudes </p><p><strong>6:30pm:</strong> Sirocco Brass </p><p><strong>8pm:</strong> Robin Barnes &amp; The Fiyabirds </p><p>‍</p><p>FREE&nbsp;and Open to the Public of All Ages </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://lafittegreenway.org/supernova/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3db10d06a35758469acd07",
+              "6a3db8d5ea3bd0230cbe619f"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.12_supernova_greenway_lafitte",
+            "slug": "no-26-12-12-supernova-greenway-lafitte",
+            "city-name": "NOLA",
+            "category-name": "Festival",
+            "category-link": null,
+            "venue-name": "Lafitte Greenway",
+            "venue-link": "http://lafittegreenway.org",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "soul",
+              "R&B",
+              "singer-songwriter"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b162444954eabb09468093e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T03:13:08.585Z",
+          "lastUpdated": "2026-12-07T03:13:08.585Z",
+          "createdOn": "2026-12-07T03:13:08.585Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Girls Play Trumpets Too Holiday Concert & Benefit",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318d5758911635dad0aa91",
+            "start-date": "2026-12-12T21:00:00.000Z",
+            "event-time": "4PM",
+            "event-description": "<p><strong><em>Girls Play Trumpets Too Holiday Concert </em></strong></p><p>Hosted by Malik Mingo, with a special guest. </p><p>Step into the rhythm of the season and experience the brilliance of young girls redefining what it means to play loud, lead proud, and shine bright. This Holiday Concert is more than a performance, it’s a celebration of empowerment, artistry, and the boundless spirit of sisterhood through music. </p><p>Prepare to be inspired as our rising trumpeters fill the room with soul-stirring melodies and festive joy. Every note they play echoes their mission to break barriers, build confidence, and amplify the next generation of women in music. </p><p>Tickets $20 GA (Early Bird) | $60 VIP | $8 Children Under 12yo </p><p>‍</p><p>2:30pm Doors | 4:00pm Concert </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.zeffy.com/en-US/ticketing/girls-play-trumpets-too-presents-a-holiday-concert--2026",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3da8cbfa6118c2dd0e7287",
+              "6a3da8d7d1dfdb84877495ad",
+              "6a38d5cd9d169080eff44009",
+              "6a3d97dc2feaaf8b3f175efa"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.12_girls_play_trumpets_too_holiday_concert",
+            "slug": "no-26-12-12-girls-play-trumpets-too-holiday-concert",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Ellis Marsalis Center for Music",
+            "venue-link": "https://www.ellismarsaliscenter.org/",
+            "tags-name": [
+              "New Orleans",
+              "brass",
+              "brass band",
+              "funk",
+              "soul"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b162242b815626e978a2242",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T03:04:34.831Z",
+          "lastUpdated": "2026-12-07T03:04:34.831Z",
+          "createdOn": "2026-12-07T03:04:34.831Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kid Merv & All That Jazz",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318b98db57c3c8fbba33fb",
+            "start-date": "2026-12-12T01:00:00.000Z",
+            "event-time": "8PM",
+            "event-description": "<p><strong>Kid Merv &amp; All That Jazz</strong> is a renowned New Orleans band led by trumpeter and vocalist <strong>Mervin Campbell</strong>. Known for his traditional jazz, brass, and funk performances, Campbell heavily emulates the classic styles of two of his largest influences, Louis Armstrong and Louis Prima. <strong>Mervin \"Kid Merv\" Campbell</strong> is a deeply rooted New Orleans musician. His career began in his youth, playing trumpet in the famous St. Augustine High School Marching 100 and the legendary <strong>Olympia Brass Band</strong>. He went on to form <strong>The</strong> <strong>Young Olympians</strong>, which ultimately morphed into the now globally recognized <strong>Soul Rebels Brass Band,</strong> aka now<strong> The Soul Rebels. </strong>Over his career, he has also played with notable groups like the Treme Brass Band, the Louis Armstrong Society Band, and the Original Royal Players Brass Band. Kid Merv &amp; All That Jazz are a staple on the local festival circuit, performing regularly at major events like the French Quarter Festival, Satchmo SummerFest, and the New Orleans Jazz &amp; Heritage Festival, among many others. </p><p>Catch a healthy dose of the Spirit of New Orleans on Monday nights with Kid Merv &amp;All That Jazz at the Bourbon 'O' Bar inside the Bourbon Orleans Hotel in the heart of the French Quarter and travel back in time a bit. </p><p>‍</p><p>No Cover!&nbsp;</p><p>One Drink Minimum per guest.</p><p>Full food &amp; drink menu available. | Table reservations available. </p>",
+            "button-text": "DETAILS & RESERVATIONS ",
+            "button-link": "https://www.bourbonorleans.com/eat-drink-jazz/bourbon-o-bar/#bourbon-o-bar",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3da8cbfa6118c2dd0e7287",
+              "6a3dc0500a022a5481a97926",
+              "6a3dc06345e26029b72db5fc",
+              "698171062ef8be261a52467b"
+            ],
+            "thumbnail": null,
+            "name": "no_26_12.11_kid_merv_atj",
+            "slug": "no-26-12-11-kid-merv-atj",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Bourbon 'O' Bar  (Bourbon Orleans Hotel)",
+            "venue-link": "https://www.bourbonorleans.com/eat-drink-jazz/bourbon-o-bar/#bourbon-o-bar",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "brass",
+              "classic jazz",
+              "swingin' jazz",
+              "No Cover"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1620ddf13ba6e1f6020ef4",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-07T03:03:17.329Z",
+          "lastUpdated": "2026-12-07T03:03:17.329Z",
+          "createdOn": "2026-12-07T02:58:37.113Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lafitte Greenway SUPERNOVA Festival & Holiday Market feat. Jelly Joseph, Sari Jordan, James Jordan & The Situation More ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "6a8ba5e6ab3a72ddeff04774",
+            "venue": "6b162107e15bef6f9c1e1e41",
+            "start-date": "2026-12-11T22:00:00.000Z",
+            "event-time": "5PM - 9PM (FREE)",
+            "event-description": "<p><strong>Doors 5pm | Music 6-9pm | </strong>Greenway Supernova is a festival of community connection, artistic celebration, and neighborhood vitality. This <strong>free</strong> light art and music experience transforms the Greenway Plaza and Greenway Station into a canvas of creativity and joy, bringing together thousands of neighbors for an unforgettable end-of-year celebration. </p><p>Enjoy light art installations by local artists all along the plaza and station, Holiday shopping from local New Orleans vendors, plus food and drinks, and Live Music! </p><p><strong>Entertainment Lineup for December 11th:</strong> </p><p><strong>6pm:</strong> Sari Jordan &nbsp;</p><p><strong>6:30pm:</strong> James Jordan &amp; The Situation </p><p><strong>8pm:</strong> Jelly Joseph </p><p>‍</p><p>FREE&nbsp;and Open to the Public of All Ages </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://lafittegreenway.org/supernova/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3db10d06a35758469acd07",
+              "6a3db8d5ea3bd0230cbe619f"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.11_supernova_greenway_lafitte",
+            "slug": "no-26-12-11-supernova-greenway-lafitte",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Festival",
+            "category-link": null,
+            "venue-name": "Lafitte Greenway",
+            "venue-link": "http://lafittegreenway.org",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "soul",
+              "R&B",
+              "singer-songwriter"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b15e7023ddc593f4adea750",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
@@ -1367,13 +1615,13 @@
         {
           "id": "6b15d9c1046376d58c227e41",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-06T21:55:13.514Z",
-          "lastUpdated": "2026-12-06T21:55:13.514Z",
+          "lastPublished": "2026-12-07T02:53:46.000Z",
+          "lastUpdated": "2026-12-07T02:53:46.000Z",
           "createdOn": "2026-12-06T21:55:13.514Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Johnny Vidacovich Trio with Joe Ashlar & Wil Bernard",
+            "event-title": "Johnny Vidacovich Trio with Joe Ashlar & Will Bernard",
             "city": "7a45f5b9b635e884a5956aaa2193dc09",
             "feature": null,
             "category": "690c1347dcc89dd7991187eb",
@@ -1621,13 +1869,13 @@
         {
           "id": "6b15d6e2ae7583ab4179ccf5",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-06T21:42:58.954Z",
-          "lastUpdated": "2026-12-06T21:42:58.954Z",
+          "lastPublished": "2026-12-07T02:54:50.921Z",
+          "lastUpdated": "2026-12-07T02:54:50.921Z",
           "createdOn": "2026-12-06T21:42:58.954Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "FMIA Annal Holiday Caroling on Frenchmen Street with the Pfister Sisters",
+            "event-title": "FMIA Annual Holiday Caroling on Frenchmen Street with the Pfister Sisters",
             "city": "7a45f5b9b635e884a5956aaa2193dc09",
             "feature": "bfc03e88f9ceafa688540946cd9a5b81",
             "category": "690c1347dcc89dd7991187eb",
@@ -80393,6 +80641,42 @@
             "thumbnail": null,
             "name": "ny_26.10.19_vanguard",
             "slug": "ny-26-10-19-vanguard",
+            "city-name": "NYC",
+            "venue-name": "Village Vanguard",
+            "venue-link": "https://villagevanguard.com/",
+            "tags-name": [
+              "15+"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6ab14ed7f9239acaa5712792",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-09-25T10:40:50.054Z",
+          "lastUpdated": "2026-09-21T15:35:54.340Z",
+          "createdOn": "2026-09-21T15:35:51.257Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Vanguard Jazz Orchestra",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a03014bbcf5f188daa1d2c7",
+            "start-date": "2026-10-13T00:00:00.000Z",
+            "event-time": "8 & 10PM",
+            "event-description": null,
+            "button-text": "Buy tickets",
+            "button-link": "https://vv.squadup.com/artists/vanguard-jazz-orchestra",
+            "tags": [
+              "6a2d488e1ac36d393480cfab"
+            ],
+            "thumbnail": null,
+            "name": "ny_26.10.12_vanguard",
+            "slug": "ny-26-10-12-vanguard",
             "city-name": "NYC",
             "venue-name": "Village Vanguard",
             "venue-link": "https://villagevanguard.com/",
