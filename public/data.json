@@ -1,12 +1,68 @@
 {
-  "fetchedAt": "2026-12-11T03:04:21.595Z",
+  "fetchedAt": "2026-12-11T18:31:08.595Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4511,
+      "itemCount": 4513,
       "items": [
+        {
+          "id": "6b1c1d29b40c6f4d6ae19246",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-11T15:56:26.034Z",
+          "lastUpdated": "2026-12-11T15:56:26.034Z",
+          "createdOn": "2026-12-11T15:56:25.045Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Matt Wilson’s Christmas Tree-O ",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2ee19e1ea9436a608308f5",
+            "start-date": "2026-12-23T00:00:00.000Z",
+            "event-time": "7 & 9PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_2026.12.22_wilson ",
+            "slug": "ny-2026-12-22-wilson",
+            "city-name": "NYC",
+            "venue-name": "Dizzy's Club, Jazz at Lincoln Center",
+            "venue-link": "https://jazz.org/dizzys"
+          }
+        },
+        {
+          "id": "6b1c1d1ab711ac128672eea0",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-11T15:56:29.729Z",
+          "lastUpdated": "2026-12-11T15:56:29.729Z",
+          "createdOn": "2026-12-11T15:56:10.448Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Matt Wilson’s Christmas Tree-O ",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": null,
+            "category": null,
+            "venue": "6a2ee19e1ea9436a608308f5",
+            "start-date": "2026-12-22T00:00:00.000Z",
+            "event-time": "7 & 9PM",
+            "event-description": null,
+            "button-text": null,
+            "button-link": null,
+            "tags": null,
+            "thumbnail": null,
+            "name": "ny_2026.12.21_wilson",
+            "slug": "ny-2026-12-21-wilson",
+            "city-name": "NYC",
+            "venue-name": "Dizzy's Club, Jazz at Lincoln Center",
+            "venue-link": "https://jazz.org/dizzys"
+          }
+        },
         {
           "id": "6b18215432c5834c24f776bb",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
