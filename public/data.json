@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T13:55:20.279Z",
+  "fetchedAt": "2026-12-13T04:46:53.142Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
@@ -978,8 +978,8 @@
         {
           "id": "6b179b33f9ce45bdb0ed0865",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-08T05:52:59.160Z",
-          "lastUpdated": "2026-12-08T05:52:59.160Z",
+          "lastPublished": "2026-12-12T14:14:58.744Z",
+          "lastUpdated": "2026-12-12T14:14:58.744Z",
           "createdOn": "2026-12-08T05:52:51.026Z",
           "isArchived": false,
           "isDraft": false,
@@ -988,7 +988,7 @@
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
-            "venue": "6a2cc7721ad72d3a0dfb6763",
+            "venue": "6a2ef1735182a5b586f6de0d",
             "start-date": "2026-12-18T00:00:00.000Z",
             "event-time": "7 & 9PM",
             "event-description": null,
@@ -999,15 +999,15 @@
             "name": "ny_26.12.17_charles",
             "slug": "ny-26-12-17-charles",
             "city-name": "NYC",
-            "venue-name": "Birdland",
-            "venue-link": "https://www.birdlandjazz.com/"
+            "venue-name": "The Pocket",
+            "venue-link": "https://thepocketnyc.com/"
           }
         },
         {
           "id": "6b179b21d8614a07e4f8d5ed",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-08T05:52:35.581Z",
-          "lastUpdated": "2026-12-08T05:52:35.581Z",
+          "lastPublished": "2026-12-12T14:15:06.378Z",
+          "lastUpdated": "2026-12-12T14:15:06.378Z",
           "createdOn": "2026-12-08T05:52:33.910Z",
           "isArchived": false,
           "isDraft": false,
@@ -1016,7 +1016,7 @@
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
-            "venue": "6a2cc7721ad72d3a0dfb6763",
+            "venue": "6a2ef1735182a5b586f6de0d",
             "start-date": "2026-12-17T00:00:00.000Z",
             "event-time": "7 & 9PM",
             "event-description": null,
@@ -1027,8 +1027,8 @@
             "name": "ny_26.12.16_charles",
             "slug": "ny-26-12-16-charles",
             "city-name": "NYC",
-            "venue-name": "Birdland",
-            "venue-link": "https://www.birdlandjazz.com/"
+            "venue-name": "The Pocket",
+            "venue-link": "https://thepocketnyc.com/"
           }
         },
         {
@@ -11941,13 +11941,13 @@
         {
           "id": "6b114741b86eb4e20a56bfba",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-03T10:42:17.752Z",
-          "lastUpdated": "2026-12-03T10:42:17.752Z",
+          "lastPublished": "2026-12-12T14:36:43.534Z",
+          "lastUpdated": "2026-12-12T14:36:43.534Z",
           "createdOn": "2026-12-03T10:41:05.467Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Countdown 2027 Coltrane Festival: Tia Fuller with the the Countdown Festival Quartet feat. Vincent Herring and Eric Scott Reed",
+            "event-title": "Countdown 2027 Coltrane Festival: Tia Fuller with the Countdown Festival Quartet feat. Vincent Herring and Eric Scott Reed",
             "city": "44424b8b22ba115f8f892c62ff807f18",
             "feature": null,
             "category": null,
