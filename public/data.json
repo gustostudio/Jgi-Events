@@ -1,12 +1,1503 @@
 {
-  "fetchedAt": "2026-12-14T01:36:31.938Z",
+  "fetchedAt": "2026-12-14T17:50:35.672Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4528,
+      "itemCount": 4558,
       "items": [
+        {
+          "id": "6b1fa18604b494acd739e67b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T07:57:58.667Z",
+          "lastUpdated": "2026-12-14T07:57:58.667Z",
+          "createdOn": "2026-12-14T07:57:58.667Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Happy Hour with A.J. Haynes of The Seratones ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-19T21:00:00.000Z",
+            "event-time": "4:00PM - 5:30PM (FREE)",
+            "event-description": "<p>Snug Weekend Happy Hour Series featuring:&nbsp;</p><p><strong><em>A.J. HAYNES&nbsp;</em></strong></p><p><strong><em>A.J. Haynes</em> </strong>is an award winning interdisciplinary enchantress from Louisiana and leader of the acclaimed soul power band, T<em>he Seratones.</em> A current artist-in-residence at Ashé Cultural Arts Center through Artists at Work, her work spans performance, ritual, and immersive storytelling, rooted in the belief that art is collective community care. As a reproductive justice advocate, she engages sound and ancestral technologies to affirm the body as a sacred site of liberation and pleasure. With a voice both powerful and tender, A.J. plays in the liminal spaces of Black diasporic sound—soul, rock &amp; roll, disco, gospel, folk, and found-soundscapes—conjuring &nbsp;spellbinding experiences uniquely her own.</p><p>‍</p><p>3:30pm Doors </p><p><strong>4:00pm - 5:30pm Show </strong></p><p><strong><em>* This set is FREE and open to the public as part of Snug Harbor's FREE HAPPY HOUR SERIES</em></strong><em> *</em></p><p>‍<br><br>This is a free performance with no ticketing. &nbsp;Seating is on a first-come, first-served basis only.<br><br><strong>Bar Opens at 3:30pm for beverages. Restaurant is Open 5pm - 11pm for dinner after the set.</strong></p><p>Youth 13+ are permitted if accompanied for the entire set by a parent or guardian.</p><p>‍</p><p>Music Room is CLOSED 5:30pm - 6:30pm, and re-opens at 6:30pm for Ticketed 7pm Show Seating.</p>",
+            "button-text": "DETAILS",
+            "button-link": "https://snugjazz.com/tm-event/a-j-haynes/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3db58d49b3972da8b7b5f0",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3db8d5ea3bd0230cbe619f",
+              "698171062ef8be261a52467b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.19_AJ_Haynes_HH",
+            "slug": "no-26-12-19-aj-haynes-hh",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "blues",
+              "soul",
+              "singer-songwriter",
+              "No Cover"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1fa06fc48563aeea70baf6",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T07:53:19.195Z",
+          "lastUpdated": "2026-12-14T07:53:19.195Z",
+          "createdOn": "2026-12-14T07:53:19.195Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Tom Hook & Wendell Brunious Duo (FREE)",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-16T21:00:00.000Z",
+            "event-time": "4PM - 5PM (FREE) ",
+            "event-description": "<p>Tha Jazz Foundation of America (JFA)&nbsp;presents:&nbsp;</p><p><strong>Tom Hook</strong> is a veteran pianist, songwriter, and entertainer whose career spans jazz, rock, and theatrical performance. He began in Kansas City and went on to a long tenure with the Delta Queen Steamboat Company as a bandleader and entertainment director, while also performing at venues including Walt Disney World and Harrah's Casino New Orleans. Now based in New Orleans, he tours internationally, leads his New Orleans All-Stars—often featuring Wendell Brunious—and stars in his acclaimed one-man show, <em>Becoming Jelly Roll</em>. </p><p>‍<strong>Wendell Brunious</strong> is a celebrated New Orleans trumpeter, composer, and educator whose lyrical phrasing and warm tone embody the elegance of the city’s traditional jazz lineage. The son of legendary trumpeter John Brunious, he carried the family legacy forward as a longtime member and former leader of the Preservation Hall Jazz Band. Over the course of his career, Brunious has performed and recorded with artists including Wynton Marsalis, Lionel Hampton, Danny Barker, and Dr. John, remaining a vital ambassador of New Orleans jazz around the world. </p><p><strong>Doors: 3:30pm</strong><br><strong>Show: 4:00pm - 5:00pm</strong></p><p><em>This set is FREE and open to the public as part of Snug Harbor's FREE&nbsp;HAPPY&nbsp;HOUR&nbsp;SET&nbsp;SERIES</em>&nbsp; </p><p><br><br>This is a free performance with no ticketing. &nbsp;Seating is on a first come-first served basis.<br><br><strong>Bar Opens at 4:00pm for beverages. Restaurant is Open 5pm - 11pm for dinner after the show. </strong></p><p>Youth 13+ are permitted is accompanied for the entire set by a parent or guardian. </p>",
+            "button-text": "DETAILS ",
+            "button-link": "https://snugjazz.com/tm-event/tom-hook-wendell-brunious/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "698171062ef8be261a524683",
+              "69de3d2f73b19959770800ba"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.16_brunious_and_hook",
+            "slug": "no-26-12-16-brunious-and-hook",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "Free",
+              "13+"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f912abb364de6441aef04",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:48:10.826Z",
+          "lastUpdated": "2026-12-14T06:48:10.826Z",
+          "createdOn": "2026-12-14T06:48:10.826Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with the Preservation Hall All-Stars feat. Aurélien Barnes",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-22T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Aurélien Barnes</strong> leads the Preservation Hall All-Stars band for 2 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong><em>Sets at 2:30pm &amp;&nbsp;3:45pm </em></strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.22_barnes_aurelien_PHAS_creole_christmas",
+            "slug": "no-26-12-22-barnes-aurelien-phas-creole-christmas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f9115e9922bc82731124b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:47:49.005Z",
+          "lastUpdated": "2026-12-14T06:47:49.005Z",
+          "createdOn": "2026-12-14T06:47:49.005Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with the Preservation Hall All-Stars feat. Aurélien Barnes",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-21T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Aurélien Barnes</strong> leads the Preservation Hall All-Stars band for 2 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong><em>Sets at 2:30pm &amp;&nbsp;3:45pm </em></strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.21_barnes_aurelien_PHAS_creole_christmas",
+            "slug": "no-26-12-21-barnes-aurelien-phas-creole-christmas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f90883ff9141698d5551b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:45:28.548Z",
+          "lastUpdated": "2026-12-14T06:45:28.548Z",
+          "createdOn": "2026-12-14T06:45:28.548Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall Legacy Band feat. Gregg Stafford",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-20T22:00:00.000Z",
+            "event-time": "5:00PM - 8:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Gregg Stafford</strong> leads the Preservation Hall Legacy Band for 4 separate ticketed 45-Minute sets. </p><p>‍</p><p>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.20_stafford_gregg_PHLB",
+            "slug": "no-26-12-20-stafford-gregg-phlb",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f9042a617eb08b6e1d512",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:44:18.928Z",
+          "lastUpdated": "2026-12-14T06:44:18.928Z",
+          "createdOn": "2026-12-14T06:44:18.928Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with Leroy Jones & The Preservation Jazz Masters ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-20T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioers. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>THIS&nbsp;AFTERNOON, the &nbsp;Preservation Hall Legacy Band performs 2 special sets with renowned New Orleans trumpeter, <strong><em>Leroy Jones</em>,</strong> as part of their annual <strong><em>Créole Christmas</em></strong> series, featuring beloved holiday songs, <strong><em>New Orleans Créole Style!&nbsp;</em></strong></p><p>‍</p><p>Join <strong>Leroy Jones</strong> and the <strong>Preservation Jazz Masters</strong> for an evening of Traditional New Orleans Music: </p><p>Born in 1958, trumpeter <strong>Leroy Jones</strong> was raised in New Orleans’s Seventh Ward. He started playing cornet at St. Leo the Great Elementary School and soon got a trumpet. When he was twelve, his neighbor Danny Barker heard him practicing and recruited him for the Fairview Baptist Church Band, which Jones later led. Sometimes after finishing Fairview gigs in the French Quarter, Jones and his bandmates would stop by Preservation Hall to listen.</p><p>Jones went on to play with Harry Connick Jr. and His Orchestra and become a member of the New Orleans Jazz Hall of Fame. Trumpeter and composer Terence Blanchard remembers growing up around Jones: “He was the guy that was well ahead of his time. He played with a command and maturity that is still unmatched. When I listened to him play I always imagined myself having that tone, or his sense of phrasing, and definitely his sense of rhythm. He was and still is my hero.” These days, when he’s not on tour, Jones leads his own band at the Hall each week, delighting audiences with his impeccable technique, modern swing, and warm, gentle voice. He is married to Hall trombonist Katja Toivola.</p><p>‍</p><p><strong>SHOWTIMES:&nbsp;</strong></p><p>2:30pm &amp; 3:45pm</p><p>All Ages </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675",
+              "6b15d6bf3229ecf3d4f85a13"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.20_preservation_hall_with_leroy_jones_creole_christmas",
+            "slug": "no-26-12-20-preservation-hall-with-leroy-jones-creole-christmas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages",
+              "holiday music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8ef9bcf5412bac46a8a3",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:38:49.837Z",
+          "lastUpdated": "2026-12-14T06:38:49.837Z",
+          "createdOn": "2026-12-14T06:38:49.837Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with Wendell Brunious",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-19T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Wendell Brunious</strong> leads the Preservation Hall All-Stars band for 2 separate ticketed special, intimate Créole Christmas sets. </p><p>‍</p><p>Join <strong>Wendell Brunious </strong>and his <strong>Preservation All-Stars</strong> for an evening of<strong> Christmas Songs, New Orleans Créole Style!&nbsp;</strong></p><p>Trumpeter and vocalist <strong>Wendell Brunious</strong> boasts a towering musical family tree primarily flowered with trumpets. He is the son of trumpet master John “Picket” (or “Picky”) Brunious Sr. and Nazimova “Chinee” Santiago, the niece of guitarist/banjoist Willie Santiago.</p><p>Brunious believes what’s considered the <strong>“Brunious sound” </strong>all began with his father’s influence. <em>“When my father first started to develop as a trumpet player was in an era before amplification, so you had to play loud enough to hear yourself and to be heard in the band. I kind of think that’s where what some people call the Brunious sound kind of started. That ‘sound’ is being able to interpret ballads when you are also trying to hear the actual words coming out of the end of the trumpet. What was important was the tone, playing in tune, and being able to play nice ballads—not just fast stuff. My daddy used to say this: ‘If you don’t know the melody, you don’t know the song. ‘Bourbon Street Parade,’ ‘Paul Barbarin’s Second Line,’ ‘Hold that Tiger’ and a million other songs have the same form but what segregates the tunes is the melody.”</em></p><p>The talented and dedicated Wendell Brunious credits some of his early development to having worked with the <strong>Olympia Brass Band </strong>under the direction of his cousin, bandleader/saxophonist <strong>Harold Dejan.</strong> Extremely knowledgeable in the music’s tradition and history, Brunious enjoys sprinkling his conversation with advisory quotes from his father and other artists who have crossed his musical path through his decades-long career.</p><p>‍</p><p><strong>Sets at 2:30pm &amp; 3:45pm. </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675",
+              "6b15d6bf3229ecf3d4f85a13"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.19_brunious_wendell_Creole_Christmas",
+            "slug": "no-26-12-19-brunious-wendell-creole-christmas",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages",
+              "holiday music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8df674bd5d6938d57411",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:34:30.657Z",
+          "lastUpdated": "2026-12-14T06:34:30.657Z",
+          "createdOn": "2026-12-14T06:34:30.657Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall All-Stars feat. Aurélien Barnes ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-18T19:30:00.000Z",
+            "event-time": "2:30PM - 3:30PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Aurélien Barnes</strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p>2:30pm - 3:30pm </p><p>2:00pm Doors </p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.18_barnes_aurelien_PHAS",
+            "slug": "no-26-12-18-barnes-aurelien-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8d35e39a4497b259a9b6",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:31:17.670Z",
+          "lastUpdated": "2026-12-14T06:31:17.670Z",
+          "createdOn": "2026-12-14T06:31:17.670Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall All-Stars feat. Mark Braud",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-18T22:00:00.000Z",
+            "event-time": "5:00PM - 8:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Mark Braud</strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets. </p><p>Join <strong>Mark Braud </strong>and his <strong>Preservation All-Stars </strong>for an evening of Traditional New Orleans Music.</p><p>Born in 1973 into the musical <strong>Brunious</strong> and <strong>Santiago</strong> families,<strong> Mark Braud</strong> always wanted to be an entertainer. At age twelve, <strong>his uncle Wendell Brunious</strong> gave Braud a cornet, and soon after that he began playing jazz with <strong>Nicholas Payton</strong>. He recalls,<em> “I had always listened to my uncles and my grandfather [composer/trumpeter John ‘Picket’ Brunious Sr.]. . . . But when I started meeting younger guys who were into music, it was an inspiration for me to play jazz and get more into listening to records.”</em> Braud started his career with the <strong>Olympia Kids</strong>, an offshoot of the Olympia Brass Band for younger musicians, and soon began gigging, recording, and touring with New Orleans legends, including the Original Tuxedo Jazz Band, Eddie Bo, Henry Butler, Harry Connick Jr., and Dr. Michael White.</p><p>Braud began playing at the Hall when he was thirty-four, and he says a lot of people comment on how young he is. “But at some point,” says Braud, “all the other guys were young, too.” Still, the talk around the Hall is that Braud has filled his uncle John’s spot with the grace of a much older gentleman. He even tells “old man jokes.” Hall director Ben Jaffe notes, <em>“His uncles, Wendell Brunious and the late John Brunious, were both leaders of the Preservation Hall Band. . . . Mark recorded a wonderful tribute to his grandfather, ‘Hot Sausage Rag,’ a compilation of his grandfather’s compositions.”</em></p><p>‍</p><p>‍</p><p><strong>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.18_braud_mark_PHAS",
+            "slug": "no-26-12-18-braud-mark-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8d04705e3ae8247bb7b1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:30:28.748Z",
+          "lastUpdated": "2026-12-14T06:30:28.748Z",
+          "createdOn": "2026-12-14T06:30:28.748Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall All-Stars feat. Wendell Brunious",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-17T22:00:00.000Z",
+            "event-time": "5:00PM - 8:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Wendell Brunious</strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets. </p><p>‍</p><p>Join <strong>Wendell Brunious </strong>and his <strong>Preservation All-Stars</strong> for an evening of Traditional New Orleans Music.</p><p>Trumpeter and vocalist <strong>Wendell Brunious</strong> boasts a towering musical family tree primarily flowered with trumpets. He is the son of trumpet master John “Picket” (or “Picky”) Brunious Sr. and Nazimova “Chinee” Santiago, the niece of guitarist/banjoist Willie Santiago.</p><p>Brunious believes what’s considered the <strong>“Brunious sound” </strong>all began with his father’s influence. <em>“When my father first started to develop as a trumpet player was in an era before amplification, so you had to play loud enough to hear yourself and to be heard in the band. I kind of think that’s where what some people call the Brunious sound kind of started. That ‘sound’ is being able to interpret ballads when you are also trying to hear the actual words coming out of the end of the trumpet. What was important was the tone, playing in tune, and being able to play nice ballads—not just fast stuff. My daddy used to say this: ‘If you don’t know the melody, you don’t know the song. ‘Bourbon Street Parade,’ ‘Paul Barbarin’s Second Line,’ ‘Hold that Tiger’ and a million other songs have the same form but what segregates the tunes is the melody.”</em></p><p>The talented and dedicated Wendell Brunious credits some of his early development to having worked with the <strong>Olympia Brass Band </strong>under the direction of his cousin, bandleader/saxophonist <strong>Harold Dejan.</strong> Extremely knowledgeable in the music’s tradition and history, Brunious enjoys sprinkling his conversation with advisory quotes from his father and other artists who have crossed his musical path through his decades-long career.</p><p>‍</p><p><strong>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.17_brunious_wendell_PHAS",
+            "slug": "no-26-12-17-brunious-wendell-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8cd13ff9141698d4baa0",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:29:37.813Z",
+          "lastUpdated": "2026-12-14T06:29:37.813Z",
+          "createdOn": "2026-12-14T06:29:37.813Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall All-Stars feat. Aurélien Barnes ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-15T22:00:00.000Z",
+            "event-time": "5:00PM - 8:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Aurélien Barnes</strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.15_barnes_aurelien_PHAS",
+            "slug": "no-26-12-15-barnes-aurelien-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8a63bcf5412bac45ec1f",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:28:23.835Z",
+          "lastUpdated": "2026-12-14T06:28:23.835Z",
+          "createdOn": "2026-12-14T06:19:15.829Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "D'Angelo Tribute with Leaux Fye Tribe ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6b1f8b446d6530c09759f77b",
+            "start-date": "2026-12-21T00:00:00.000Z",
+            "event-time": "7PM",
+            "event-description": "<p>Leaux Fye Tribe plays the music of D'Angelo </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.instagram.com/leauxfyetribe/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a8212437a61e6094a1229d4",
+              "6a3d97dc2feaaf8b3f175efa"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.20_leaux_fye_tribe_d'angelo_tribute",
+            "slug": "no-26-12-20-leaux-fye-tribe-dangelo-tribute",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Loft 523",
+            "venue-link": "https://www.instagram.com/loft523/",
+            "tags-name": [
+              "New Orleans",
+              "electronic jazz",
+              "soul"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f89b55629ff0b94b72a53",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:16:21.370Z",
+          "lastUpdated": "2026-12-14T06:16:21.370Z",
+          "createdOn": "2026-12-14T06:16:21.370Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Robin Barnes & Friends present A Soulful Christmas Annual Christmas Eve All-Star Spectacular ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318c7c9cec0ea91a901f2f",
+            "start-date": "2026-12-25T00:00:00.000Z",
+            "event-time": "7PM",
+            "event-description": "<p>Twas the night before Christmas, and all through the house, all the people were jamming, and yes, there was BOUNCE! 🎄✨</p><p><strong><em>Robin Barnes </em></strong>is back with her annual Christmas Eve celebration!</p><p> </p><p><strong><em>Featuring:</em></strong></p><p>Robin Barnes with Pat Casey, Alvin Ford Jr., Oscar Rossignoli, plus Paul Robertson and Erion Williams of The Soul Rebels. </p><p> </p><p>Hosted by: Trixie Minx as Mrs. Claus 🎅</p><p> </p><p><strong><em>+ Special Guests:</em></strong></p><p>Bean &amp; the Boys, Sunpie Barnes, Anaïs St. John, and Chloé Marie </p><p>‍</p><p>6pm Doors </p><p><strong>7pm - 9pm Show </strong></p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.eventbrite.com/e/soulful-christmas-robin-barnes-friends-tickets-2004877116425?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=es1-listing-t",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a38d5cd9d169080eff44009",
+              "6a3db10d06a35758469acd07",
+              "6a3832d81051ca44000ec45e"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.24_robin_barnes_soulful_christmas",
+            "slug": "no-26-12-24-robin-barnes-soulful-christmas",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "d.b.a. New Orleans ",
+            "venue-link": "https://www.dbaneworleans.com/",
+            "tags-name": [
+              "New Orleans",
+              "soul",
+              "funk",
+              "R&B",
+              "jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f8841e9922bc8272f5e80",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:10:09.833Z",
+          "lastUpdated": "2026-12-14T06:10:09.833Z",
+          "createdOn": "2026-12-14T06:10:09.833Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Sally Baby's Silver Dollars ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a3d9fe14e20c8f7fb6fa280",
+            "start-date": "2026-12-20T01:00:00.000Z",
+            "event-time": "8PM",
+            "event-description": "<p><strong><em>Sally Baby’s Silver Dollars</em> i</strong>s a high-energy roots band steeped in the sounds of early American jazz, blues, and string band traditions. &nbsp;Led by the dynamic guitarist and songwriter <strong><em>Sal Geloso</em></strong>, the group blends vintage swing with a modern edge, incorporating elements of New Orleans R&amp;B, calypso, and second lines through the jazz. canon .They deliver foot-stomping rhythms, tight harmonies, and spirited musicianship that feels equally at home on a festival stage or in a packed neighborhood bar. With a repertoire that moves effortlessly from classic tunes to inventive originals, Sally Baby Silver Dollars captures the grit, joy, and timeless storytelling at the heart of American roots music.</p><p>8pm Show </p><p><em>NP&nbsp;COVER!&nbsp;</em></p>",
+            "button-text": "DETAILS",
+            "button-link": "https://goodmeasurenola.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6adda16f0f473cebbae257aa",
+              "6a3db58d49b3972da8b7b5f0",
+              "6aa962bfe4951717245e17ea",
+              "6a3db8d5ea3bd0230cbe619f"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.19_sally_baby_silver_dollars_GM",
+            "slug": "no-26-12-19-sally-baby-silver-dollars-gm",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Good Measure at The Barnett Hotel",
+            "venue-link": "https://goodmeasurenola.com/",
+            "tags-name": [
+              "New Orleans",
+              "gypsy jazz",
+              "blues",
+              "Louisiana Roots Music",
+              "singer-songwriter"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f876ef904e96a083d36a4",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T06:06:38.735Z",
+          "lastUpdated": "2026-12-14T06:06:38.735Z",
+          "createdOn": "2026-12-14T06:06:38.735Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "James Andrews & The Crescent City All-Stars ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318c7c9cec0ea91a901f2f",
+            "start-date": "2026-12-20T03:00:00.000Z",
+            "event-time": "10PM",
+            "event-description": "<p>James Andrews &amp; The Crescent City All-Stars </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.dbaneworleans.com/shows",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3da8cbfa6118c2dd0e7287",
+              "6a38d5cd9d169080eff44009",
+              "6a3d97dc2feaaf8b3f175efa"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.19_andrews_james_crescent_city_allstars",
+            "slug": "no-26-12-19-andrews-james-crescent-city-allstars",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "d.b.a. New Orleans ",
+            "venue-link": "https://www.dbaneworleans.com/",
+            "tags-name": [
+              "New Orleans",
+              "brass",
+              "funk",
+              "soul"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f829dc5aed3bda5e0e19e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:46:05.822Z",
+          "lastUpdated": "2026-12-14T05:46:05.822Z",
+          "createdOn": "2026-12-14T05:46:05.822Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Victor Wooten & The Wooten Brothers ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a3e1e9fce442fae52b0ee02",
+            "start-date": "2026-12-21T01:00:00.000Z",
+            "event-time": "8PM",
+            "event-description": "<p>Victor Wooten &amp; The Wooten Brothers </p><p>one night only </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://tipitinas.com/event/14987013/victor-wooten-the-wooten-brothers/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3db58d49b3972da8b7b5f0",
+              "6a82843212d5e1afb618736c",
+              "6a38d5cd9d169080eff44009",
+              "6a5409e42bdfdb9477100c16"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.20_wooten_brothers",
+            "slug": "no-26-12-20-wooten-brothers",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Tipitina's",
+            "venue-link": "https://tipitinas.com/",
+            "tags-name": [
+              "New Orleans",
+              "blues",
+              "blues-rock",
+              "funk",
+              "funk fusion"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f81abca3961280cfb8289",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:42:03.165Z",
+          "lastUpdated": "2026-12-14T05:42:03.165Z",
+          "createdOn": "2026-12-14T05:42:03.165Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Big Sam's Funky Nation +sg",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a3e1e9fce442fae52b0ee02",
+            "start-date": "2026-12-19T02:00:00.000Z",
+            "event-time": "9PM",
+            "event-description": "<h2>Big Sam's Funky Nation </h2><h2>with Special Guests: </h2><h2>Dave Lemon &amp; Kortana </h2><h2>+ Joe Marcinek Band</h2><p>‍</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://tipitinas.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3da8cbfa6118c2dd0e7287",
+              "6a3db10d06a35758469acd07"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.18_big_sams_funky_nation",
+            "slug": "no-26-12-18-big-sams-funky-nation",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Tipitina's",
+            "venue-link": "https://tipitinas.com/",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "soul",
+              "brass",
+              "R&B"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f810d73fd3b4c69692a98",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:39:25.055Z",
+          "lastUpdated": "2026-12-14T05:39:25.055Z",
+          "createdOn": "2026-12-14T05:39:25.055Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kid Merv & All That Jazz",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a31cdaa8025615f175ea42e",
+            "start-date": "2026-12-19T00:00:00.000Z",
+            "event-time": "7PM",
+            "event-description": "<p><strong>Kid Merv &amp; All That Jazz</strong> is a renowned New Orleans band led by trumpeter and vocalist <strong>Mervin Campbell</strong>. Known for his traditional jazz, brass, and funk performances, Campbell heavily emulates the classic styles of two of his largest influences, Louis Armstrong and Louis Prima. <strong>Mervin \"Kid Merv\" Campbell</strong> is a deeply rooted New Orleans musician. His career began in his youth, playing trumpet in the famous St. Augustine High School Marching 100 and the legendary <strong>Olympia Brass Band</strong>. He went on to form <strong>The</strong> <strong>Young Olympians</strong>, which ultimately morphed into the now globally recognized <strong>Soul Rebels Brass Band,</strong> aka now<strong> The Soul Rebels. </strong>Over his career, he has also played with notable groups like the Treme Brass Band, the Louis Armstrong Society Band, and the Original Royal Players Brass Band. Kid Merv &amp; All That Jazz are a staple on the local festival circuit, performing regularly at major events like the French Quarter Festival, Satchmo SummerFest, and the New Orleans Jazz &amp; Heritage Festival, among many others. </p><p>Catch a healthy dose of the Spirit of New Orleans on Monday nights with Kid Merv &amp;All That Jazz at the Bourbon 'O' Bar inside the Bourbon Orleans Hotel in the heart of the French Quarter and travel back in time a bit. </p><p>‍</p><p>7pm Showtime </p><p>No Cover!&nbsp;</p><p>One Drink Minimum per guest.</p><p>Full food &amp; drink menu available. | Table reservations available. </p>",
+            "button-text": "DETAILS & RESERVATIONS ",
+            "button-link": "https://www.threemariesjazzclub.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3da8cbfa6118c2dd0e7287",
+              "6a3dc0500a022a5481a97926",
+              "6a3dc06345e26029b72db5fc",
+              "698171062ef8be261a52467b"
+            ],
+            "thumbnail": null,
+            "name": "no_26_12.14_kid_merv_atj_3Maries",
+            "slug": "no-26-12-14-kid-merv-atj-3maries",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Three Maries Jazz Club (Omni  Royal Orleans Hotel) ",
+            "venue-link": "https://www.threemariesjazzclub.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "brass",
+              "classic jazz",
+              "swingin' jazz",
+              "No Cover"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f7feb179f347a72acf6a9",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:34:39.536Z",
+          "lastUpdated": "2026-12-14T05:34:39.536Z",
+          "createdOn": "2026-12-14T05:34:35.444Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Helen Gillet ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6ae8a364a4589b2cb1e48498",
+            "start-date": "2026-12-18T01:00:00.000Z",
+            "event-time": "8PM ",
+            "event-description": "<p><strong>Helen Gillet</strong> is a Belgian-born cellist, singer, and composer who has made New Orleans her home since 2002. She holds degrees in music and anthropology from Beloit College and a master's in music from Loyola University New Orleans, and her training under Hindustani cellist Nancy Lesh launched her into a career built around live looping, layering cello and vocal lines into a singular, genre-resistant style. She has performed at the New Orleans Jazz and Heritage Festival, Voodoo Festival, the Kennedy Center, Lincoln Center, and the Copenhagen Jazz Festival, and has recorded with Arcade Fire, Dr. John, and Marianne Faithful. Her original score for <em>Katrina &amp; Beyond</em> plays above Fats Domino's wrecked piano in a permanent exhibit at the Louisiana State Museum.</p><p>7pm Doors | 8pm Show</p><p>$10 - $20 </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.thetigermenden.com/live-music",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc3b0493eb9ffc794a7f6",
+              "6a8212437a61e6094a1229d4",
+              "698171062ef8be261a52467b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.17_gillet_helen",
+            "slug": "no-26-12-17-gillet-helen",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "The Tigermen Den",
+            "venue-link": "https://www.thetigermenden.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "folk",
+              "electronic jazz",
+              "No Cover"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f7f216389c41cec433c92",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:31:13.550Z",
+          "lastUpdated": "2026-12-14T05:31:13.550Z",
+          "createdOn": "2026-12-14T05:31:13.550Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "YUSA",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a3d9fe14e20c8f7fb6fa280",
+            "start-date": "2026-12-18T01:00:00.000Z",
+            "event-time": "8PM",
+            "event-description": "<p>Regarded as an Ambassador of 21st Century Cuban Music, guitarist, bassist, vocalist, composer and tres player, <a href=\"https://www.instagram.com/yusa_music/?hl=en\"><strong>YUSA</strong></a>, is no stranger to New Orleans, as she has been spending time in the city and collaborating with many of our esteemed musicians since 2016 when she first performed with the Cuban band <strong>Telmary</strong> at the New Orleans Jazz &amp; Heritage Festival, and officially made the Crescent City her home in 2019, after spending some time in Miami and Argentina.</p><p>YUSA is recognized as one of the leading voices of Cuban music today. Her compositions have earned the acclaim of both her contemporaries on the island and international admirers. Born in Havana, music and the ocean have been central to her artistic production as a singer-songwriter. </p><p>She signed to the UK label <strong>Tumi Music</strong> in 2002 and released a handful of albums to critical acclaim, including multiple <strong>CubaDisco Awards</strong> and a <strong>BBC Radio World Music Award.</strong> In 2008, she founded her own label, Yusa Music, on which she released her 5th album in 2012. </p><p>YUSA blazed trails in early years as a member of the all-women improvisational quintet <strong>Quasi Jazz</strong>, cementing her voice in the jazz fusion world, but she is perhaps most known as one of the core members of Quasi-Jazz to then go on and found the popular all-star Cuban timba-funk band<a href=\"https://www.instagram.com/interactivo_de_cuba/?hl=en\"><strong> Interactivo, </strong></a>serving as one its central composers.</p><p>She brings her vibrant blend of trova, son, pop, jazz, Cuban and Brasilian rhythms to the stage and leaves the audience always wanting more. Yusa draws the listener in with her uncommon and very personal style, integrating Cuban music with music from around the globe, avoiding clichés and achieving the ever-elusive “fusion.”</p><p>If you've seen Yusa live once, you still haven't seen her.</p><p>‍</p><p><strong>Two Sets at 8pm &amp; 10pm </strong></p><p>‍</p><p>NO&nbsp;COVER!&nbsp; But seating is limited, so early arrival is strongly suggested. One Drink Minimum per guest. Full Bar &amp;&nbsp;Food Menu Available. </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://goodmeasurenola.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc9a31d702c15e46d73e2",
+              "6a38c5fc888935521812a4b0",
+              "6a3dbe6a496c109a25be6519",
+              "6a3db58d49b3972da8b7b5f0",
+              "6a38c8cd3d7a1c73c9aefaa9",
+              "698171062ef8be261a524683"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.17_yusa_good_measure",
+            "slug": "no-26-12-17-yusa-good-measure",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Good Measure at The Barnett Hotel",
+            "venue-link": "https://goodmeasurenola.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "jazz fusion",
+              "modern jazz",
+              "contemporary jazz",
+              "blues",
+              "world music",
+              "Free"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f7e707a41b4c9f0685001",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:28:16.485Z",
+          "lastUpdated": "2026-12-14T05:28:16.485Z",
+          "createdOn": "2026-12-14T05:28:16.485Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lawrence Sieberth (solo piano) ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a5459cfa7e64d51039c2e14",
+            "start-date": "2026-12-16T20:00:00.000Z",
+            "event-time": "3PM - 4PM (FREE_",
+            "event-description": "<p>Pianist, composer, and producer <strong><em>Lawrence Sieberth</em> </strong>blends jazz, classical, and world music with adventurous improvisation, funk, and Afro-Cuban rhythms to create a distinctive, genre-crossing sound. A longtime fixture of the New Orleans music scene, he has performed at the New Orleans Jazz &amp; Heritage Festival for more than 30 years and collaborated with artists including Allen Toussaint, Irma Thomas, Charles Neville, and Victor Goines. His diverse recordings range from traditional New Orleans jazz to experimental contemporary music, showcasing his versatility as both a performer and compose. </p><p>This afternoon, the New Orleans Jazz National Historic Park presents an intimate solo piano set from Sieberth. </p><p>3pm - 4pm </p><p>‍</p><p>FREE&nbsp;and Open to the Public of All Ages </p><p>Space is limited and seating is first-come, first-served. </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.nps.gov/jazz/index.htm",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc0500a022a5481a97926",
+              "6a38c5fc888935521812a4b0",
+              "698171062ef8be261a524683"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.16_sieberth_lawrence_solo",
+            "slug": "no-26-12-16-sieberth-lawrence-solo",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "New Orleans Jazz National Historic Park",
+            "venue-link": "https://www.nps.gov/jazz/index.htm",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "classic jazz",
+              "modern jazz",
+              "Free"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f7cf956bb919e715264b2",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:22:01.816Z",
+          "lastUpdated": "2026-12-14T05:22:01.816Z",
+          "createdOn": "2026-12-14T05:22:01.816Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Joe Krown",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a820ecd23ca7a92f4807077",
+            "start-date": "2026-12-17T00:00:00.000Z",
+            "event-time": "7PM",
+            "event-description": "<p>Joe Krown solo piano, or sometimes his trio.</p><p>‍</p><p><strong>Joe Krown</strong> is a New Orleans piano and B-3 master, known for his prowess in the funk, blues, boogie-woogie and jazz arenas, and for his work with The Joe Krown Organ Combo, for his legacy with the late Clarence “Gatemouth” Brown and, presently, as a member of the hard-touring Kenny Wayne Shepard Band, among others. </p><p>‍</p><p>‍</p><p>NO&nbsp;COVER&nbsp;</p><p>Full Bar &amp;&nbsp;Kitchen Available </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.buffasbar.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3db58d49b3972da8b7b5f0",
+              "6a3832d81051ca44000ec45e",
+              "6a3db8d5ea3bd0230cbe619f"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.16_krown_joe",
+            "slug": "no-26-12-16-krown-joe",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Buffa's Bar & Lounge ",
+            "venue-link": "https://www.buffasbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "blues",
+              "jazz",
+              "singer-songwriter"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f7c4beddf18da453cafbc",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:23:16.662Z",
+          "lastUpdated": "2026-12-14T05:23:16.662Z",
+          "createdOn": "2026-12-14T05:19:07.440Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "JFA presents the John Boutté Christmas Special featuring Herman LeBeaux, Oscar Rossignoli, Nobu Ozaki, Caleb Tokarska ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6aebd42a9424f15c281f85e1",
+            "start-date": "2026-12-16T19:00:00.000Z",
+            "event-time": "2PM - 3PM (FREE)",
+            "event-description": "<p>The Jazz Foundation of America (JFA) presents:&nbsp;</p><p><strong><em>John Boutté,</em></strong> who wrote \"Tremé Song,\" the theme for HBO's hit TV&nbsp;series, <em>Tremé,</em> brings his holiday show to the stage. He has won <em>OffBeat Magazine's</em> Best Male Vocalist Award year after year, and moves easily between jazz, gospel, R&amp;B and soul. </p><p>For this afternoon of holiday music, Boutté is joined by his band: pianist Oscar Rossignoli, guitarist Caleb Tokarska, bassist Nobu Ozaki and drummer Herman LeBeaux. </p><p>‍</p><p>FREE and Open to the Public of All Ages!&nbsp;</p><p>Seating is First-Come, First-Served. </p><p>1:30pm Doors |&nbsp;2:00pm Show </p><p>‍</p><p>Located inside the Jazz Museum's 3rd Floor performance room. </p>",
+            "button-text": "DETAILS ",
+            "button-link": "https://nolajazzmuseum.org/events/2026/12/16/jazz-foundation-of-america-jfa-presents",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6b15d6bf3229ecf3d4f85a13",
+              "698171062ef8be261a524683",
+              "698171062ef8be261a52467b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.16_boutte_john_christmas_special",
+            "slug": "no-26-12-16-boutte-john-christmas-special",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "New Orleans Jazz Museum",
+            "venue-link": "https://nolajazzmuseum.org/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "holiday music",
+              "Free",
+              "No Cover"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f7afed4d7643f16df61d1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T05:13:34.939Z",
+          "lastUpdated": "2026-12-14T05:13:34.939Z",
+          "createdOn": "2026-12-14T05:13:34.939Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Carl LeBlanc Holiday Courtyard Concert with Connie Whitfield Fitch & Dwight Fitch, Sr.",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6aebd42a9424f15c281f85e1",
+            "start-date": "2026-12-15T22:00:00.000Z",
+            "event-time": "5PM - 6PM (FREE)",
+            "event-description": "<p><strong><em>Carl LeBlanc</em></strong> is a New Orleans-born guitarist and banjo player known for blending traditional New Orleans styles, including Mardi Gras Indian and second-line music, with avant-garde jazz. He has performed and recorded with legendary artists such as Sun Ra, Preservation Hall, Fats Domino, and Allen Toussaint, releasing seven solo albums throughout his career. As an educator, composer, and performer, LeBlanc continues to preserve and celebrate the rich musical traditions of New Orleans. </p><p>The featured artists for this show are <strong><em>Connie Whitfield Fitch</em></strong> and <strong><em>Dwight Fitch, Sr.,</em></strong> New Orleans natives whose love for music, faith, family, and community has shaped a remarkable legacy spanning more than five decades. Their shared passion for music blossomed into a lifelong partnership. Accomplished musicians, recording artist, educators and ministers of music, Connie and Dwight have enriched the cultural and spiritual fabric of New Orleans through their performances, music ministry and dedication to nurturing generations of musician.</p><p>The New Orleans Jazz Museum presents its weekly Balcony and Courtyard Show, sponsored by the Positive Vibrations Foundation, every Tuesday at 5:00 PM - Bring your blankets and chairs! Seating is not provided for outdoor programs. </p><p><em>FREE and Open to the Public of All Ages!&nbsp;</em></p><p>‍</p><p>Louisiana Pizza Kitchen and Cafe Envie directly to / across the street from the Jazz Museum lawn serve food &amp; drinks, which guests are welcome to bring inside the Jazz Museum courtyard. </p>",
+            "button-text": "DETAILS",
+            "button-link": "https://nolajazzmuseum.org/events/2026/12/15/carl-leblance-holiday-show",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "698171062ef8be261a524683",
+              "698171062ef8be261a52467b",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.15_leblanc_carl_holiday_show",
+            "slug": "no-26-12-15-leblanc-carl-holiday-show",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "New Orleans Jazz Museum",
+            "venue-link": "https://nolajazzmuseum.org/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "Free",
+              "No Cover",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f779c9a04279823feb86f",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T04:59:08.489Z",
+          "lastUpdated": "2026-12-14T04:59:08.489Z",
+          "createdOn": "2026-12-14T04:59:08.489Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Booker & Beyond Piano Series feat. Dwight Fitch Jr. ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318d5758911635dad0aa91",
+            "start-date": "2026-12-15T23:00:00.000Z",
+            "event-time": "6:00PM - 7:30PM",
+            "event-description": "<p>The Ellis Marsalis Center for Music presents its mothly <strong><em>Booker &amp;&nbsp;Beyond Piano Series</em></strong> celebrating the musical legacy of the late, great James Booker aka The Bayou Maharaja aka the Black Liberace, each Thursday featuring a different New Orleans solo piano player. </p><p>‍</p><p><strong><em>THIS&nbsp;MONTH featuring: Dwight Fitch Jr. </em></strong></p><p>‍</p><p>6:00pm Doors </p><p><strong><em>6:30pm - 7:30pm Showtime </em></strong></p><p>‍</p><p>$5 - $45 Sliding Scale Tickets </p>",
+            "button-text": "DETAILS & TICKETS ",
+            "button-link": "https://www.ellismarsaliscenter.org/on-the-stage/concerts/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a9afd73159d0c910dc498b2",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc9a31d702c15e46d73e2",
+              "6a3db58d49b3972da8b7b5f0",
+              "6a3db10d06a35758469acd07",
+              "6a9afdd13fdfb30a4fb07172"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.15_booker_beyond_EMC_dwight_fitch",
+            "slug": "no-26-12-15-booker-beyond-emc-dwight-fitch",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Ellis Marsalis Center for Music",
+            "venue-link": "https://www.ellismarsaliscenter.org/",
+            "tags-name": [
+              "New Orleans",
+              "solo piano",
+              "jazz",
+              "jazz fusion",
+              "blues",
+              "R&B",
+              "Boogie-Woogie"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f75fe736215c5bb451db1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T04:52:14.769Z",
+          "lastUpdated": "2026-12-14T04:52:14.769Z",
+          "createdOn": "2026-12-14T04:52:14.769Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Gio's Jazz Jam with Gio Blackmon, Chip Wilson, Carol C & More ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "6912eddbd0ba2a21bf7661ca",
+            "venue": "6a3dad68007dc59756251c1a",
+            "start-date": "2026-12-15T01:00:00.000Z",
+            "event-time": "8PM (FREE) ",
+            "event-description": "<p>Café Istanbul hosts Gio’s Jazz Jam, featuring Gio Blackmon, Chip Wilson, Carol C, Justin Filmer, Rick Perles, Tanya Huang, Vic Cangelosi, and Caleb Kleman. </p><p>This is a recurring open jam session on Monday Nights. Bring your instrument and come hungry because the red beans and fried chicken are free! </p><p>8pm - 11pm </p>",
+            "button-text": "VENUE INFO",
+            "button-link": "https://www.cafeistanbulnola.com/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6adda16f0f473cebbae257aa",
+              "6a3dbe6a496c109a25be6519",
+              "698171062ef8be261a524683"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.14_gios_jazz_jam",
+            "slug": "no-26-12-14-gios-jazz-jam",
+            "city-name": "NOLA",
+            "category-name": "Jam Session",
+            "category-link": null,
+            "venue-name": "Café Istanbul (New Orleans)",
+            "venue-link": "https://www.cafeistanbulnola.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "gypsy jazz",
+              "contemporary jazz",
+              "Free"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f75077a41b4c9f066cd87",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T04:48:07.260Z",
+          "lastUpdated": "2026-12-14T04:48:07.260Z",
+          "createdOn": "2026-12-14T04:48:07.260Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Kid Merv & All That Jazz",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318b98db57c3c8fbba33fb",
+            "start-date": "2026-12-15T01:00:00.000Z",
+            "event-time": "8PM",
+            "event-description": "<p><strong>Kid Merv &amp; All That Jazz</strong> is a renowned New Orleans band led by trumpeter and vocalist <strong>Mervin Campbell</strong>. Known for his traditional jazz, brass, and funk performances, Campbell heavily emulates the classic styles of two of his largest influences, Louis Armstrong and Louis Prima. <strong>Mervin \"Kid Merv\" Campbell</strong> is a deeply rooted New Orleans musician. His career began in his youth, playing trumpet in the famous St. Augustine High School Marching 100 and the legendary <strong>Olympia Brass Band</strong>. He went on to form <strong>The</strong> <strong>Young Olympians</strong>, which ultimately morphed into the now globally recognized <strong>Soul Rebels Brass Band,</strong> aka now<strong> The Soul Rebels. </strong>Over his career, he has also played with notable groups like the Treme Brass Band, the Louis Armstrong Society Band, and the Original Royal Players Brass Band. Kid Merv &amp; All That Jazz are a staple on the local festival circuit, performing regularly at major events like the French Quarter Festival, Satchmo SummerFest, and the New Orleans Jazz &amp; Heritage Festival, among many others. </p><p>Catch a healthy dose of the Spirit of New Orleans on Monday nights with Kid Merv &amp;All That Jazz at the Bourbon 'O' Bar inside the Bourbon Orleans Hotel in the heart of the French Quarter and travel back in time a bit. </p><p>‍</p><p>No Cover!&nbsp;</p><p>One Drink Minimum per guest.</p><p>Full food &amp; drink menu available. | Table reservations available. </p>",
+            "button-text": "DETAILS & RESERVATIONS ",
+            "button-link": "https://www.bourbonorleans.com/eat-drink-jazz/bourbon-o-bar/#bourbon-o-bar",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3da8cbfa6118c2dd0e7287",
+              "6a3dc0500a022a5481a97926",
+              "6a3dc06345e26029b72db5fc",
+              "698171062ef8be261a52467b"
+            ],
+            "thumbnail": null,
+            "name": "no_26_12.14_kid_merv_atj",
+            "slug": "no-26-12-14-kid-merv-atj",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Bourbon 'O' Bar  (Bourbon Orleans Hotel)",
+            "venue-link": "https://www.bourbonorleans.com/eat-drink-jazz/bourbon-o-bar/#bourbon-o-bar",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "brass",
+              "classic jazz",
+              "swingin' jazz",
+              "No Cover"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f744573fd3b4c69676555",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T04:44:53.745Z",
+          "lastUpdated": "2026-12-14T04:44:53.745Z",
+          "createdOn": "2026-12-14T04:44:53.745Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Bookers Birthday Bash: A Tribute to James Booker with Johnny Vidacovich, James Singleton., Tom Worrell, Joe Krown, More ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-18T00:00:00.000Z",
+            "event-time": "7PM - 10PM",
+            "event-description": "<p>The 17th annual James Booker Birthday Bash will be featuring the rhythm section from James Bookers historic album \"classified\" with Johnny Vidacovich and James Singleton. There will be a rotating cast of pianists including;</p><p>Tom Worrell</p><p>Joe Krown</p><p>CR Gruver</p><p>River Eckert </p><p>Josh Paxton</p><p>‍</p><p>6pm Doors |&nbsp;7pm Show </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.mapleleafbar.com/events/bookers-birthday-bash",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a9afdd13fdfb30a4fb07172",
+              "6a3db10d06a35758469acd07",
+              "6a3db58d49b3972da8b7b5f0",
+              "6a3832d81051ca44000ec45e"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.17_Bookers_Birthday_Bash",
+            "slug": "no-26-12-17-bookers-birthday-bash",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "Boogie-Woogie",
+              "R&B",
+              "blues",
+              "jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f733956bb919e71510cd5",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T04:40:25.909Z",
+          "lastUpdated": "2026-12-14T04:40:25.909Z",
+          "createdOn": "2026-12-14T04:40:25.909Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "James Jordan & The Situation ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-17T01:00:00.000Z",
+            "event-time": "8PM - 10PM",
+            "event-description": "<p>Rising young powerhouse vocalist <strong>James Jordan </strong>presents his signature throwback style do-wop band with a jazzy Motown feel, The Situation, for two sets at their Saturday night monthly residency uptown. </p><p>Led by vocalist James Jordan, this rising New Orleans based band's influences span from artists like D'Angelo and Jill Scott to Earth Wind and Fire to Ella Fitzgerald and Duke Ellington. They bring life and energy to their original music and arrangements, only highlighted more by the chemistry between these young musicians.</p><p><strong>James Jordan </strong>is a New Orleans-based vocalist whose rich baritone blends R&amp;B, funk, jazz, and swing with timeless style. Born in Washington, D.C., he has earned a reputation as a dynamic and versatile performer whose soulful interpretations captivate audiences in settings ranging from intimate duos to big bands. His 2026 debut album, <strong><em>Reflections,</em></strong> explores finding freedom, joy, and growth through life's challenges.</p><p>‍</p><p><strong>This performance features: </strong></p><p>James Jordan - vocals </p><p>Michael Sze - violin </p><p>Dimitri Hanafin Reyes - piano</p><p> Dane Harter - bass </p><p>Jackson Shaeffer - drums </p><p>‍</p><p>7pm Doors |&nbsp; <strong>8pm Show </strong></p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.mapleleafbar.com/events/james-jordan-the-situation",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3db10d06a35758469acd07",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc9a31d702c15e46d73e2"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.16_jordan_james_situation",
+            "slug": "no-26-12-16-jordan-james-situation",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "soul",
+              "R&B",
+              "jazz",
+              "jazz fusion"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f71d8550a3b0762746acc",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-14T04:34:32.013Z",
+          "lastUpdated": "2026-12-14T04:34:32.013Z",
+          "createdOn": "2026-12-14T04:34:32.013Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Very Good Tuesdays ft. Alvin Ford Jr, John Maestas, Yano, Chris Senac, Carter Wilkenson + Miles Lions DJ Set ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-16T01:00:00.000Z",
+            "event-time": "8PM - 12AM",
+            "event-description": "<p>Alex Wasily &amp;&nbsp;Ari Teitel present:&nbsp;</p><p><strong>VERY&nbsp;GOOD&nbsp;TUESDAYS </strong></p><p>rotating weekly jam </p><p>‍</p><p><strong>THIS&nbsp;WEEK&nbsp;FEATURING: </strong></p><p>Alvin Ford Jr. - drums </p><p>Chris Senac - bass </p><p>Yano (Andriu Yanovski) - keys </p><p>John Maestas - guitar </p><p>Carter Wilkinson - guitar, vocals </p><p>+ DJ Set by Miles Lions </p><p>‍</p><p>7pm Doors </p><p><strong>8pm First Set </strong></p><p>10pm Second Set </p><p>‍</p><p>$15 Advance // $20 Door </p><p>21+</p>",
+            "button-text": "DETAILS & TICKETS ",
+            "button-link": "https://www.mapleleafbar.com/calendar",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a5409e42bdfdb9477100c16",
+              "6a3dc9a31d702c15e46d73e2",
+              "6a3dbe6a496c109a25be6519"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.15_very_good_tuesdays",
+            "slug": "no-26-12-15-very-good-tuesdays",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "funk fusion",
+              "jazz fusion",
+              "contemporary jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b1f2a73e39a4497b24aa0e3",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
