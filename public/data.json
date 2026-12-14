@@ -1,12 +1,196 @@
 {
-  "fetchedAt": "2026-12-13T22:59:29.835Z",
+  "fetchedAt": "2026-12-14T01:36:31.938Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4524,
+      "itemCount": 4528,
       "items": [
+        {
+          "id": "6b1f2a73e39a4497b24aa0e3",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-13T23:29:55.554Z",
+          "lastUpdated": "2026-12-13T23:29:55.554Z",
+          "createdOn": "2026-12-13T23:29:55.554Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Lawrence Sieberth presents Reflections on A Winter Solstice featuring Tony Dagradi, Pedro Segundo, and Ashley Kinoshita",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-21T00:00:00.000Z",
+            "event-time": "7PM & 9PM",
+            "event-description": "<p>Celebrate the <strong><em>Winter Solstice</em></strong> with acclaimed New Orleans pianist, composer, and producer <strong><em>Lawrence Sieberth</em></strong>, joined by saxophonist <strong>Tony Dagradi</strong> and percussionist <strong>Pedro Segundo</strong> for an evening of inspired jazz and musical exploration. A versatile musician whose work spans jazz, classical, R&amp;B, and world music, Sieberth has collaborated with artists including Allen Toussaint, Irma Thomas, Charles Neville, and Victor Goines. He has also served as a musical director and performer at the New Orleans Jazz &amp; Heritage Festival for more than 30 years.</p><p>Joining him is <strong><em>Tony Dagradi</em></strong>, an internationally recognized saxophonist, composer, and educator who has been a cornerstone of the New Orleans jazz scene for more than four decades. A founding member of the acclaimed contemporary jazz ensemble Astral Project, Dagradi has performed with Ellis Marsalis, Allen Toussaint, Dr. John, Mose Allison, and the Carla Bley Band. He is also a longtime Professor of Saxophone and Jazz Studies at Loyola University New Orleans.</p><p>Completing the trio is <strong><em>Pedro Segundo</em></strong>, an internationally accomplished Portuguese percussionist and drummer whose diverse musical background spans jazz, classical, and world music. A graduate of London's Guildhall School of Music and Drama, Segundo has performed with the Ronnie Scott's All Stars, the Academy of St Martin in the Fields, and the Scottish Chamber Orchestra, among many others. Together, these three exceptional musicians bring their distinctive voices and creative energy to a special Winter Solstice performance filled with expressive improvisation, inventive arrangements, and musical discovery.<br><br><strong><em>This performance features:</em></strong><br>Lawrence Sieberth - piano<br>Tony Dagradi - saxophone<br>Pedro Segundo - drums, percussion <br>Ashley Kinoshita - crystal bowls, Tibetan singing bowls, gong</p><p>‍</p><p><strong>Shows at 7:00pm &amp; 9:00pm </strong> </p><p>Doors at 6:30pm &amp; 8:30pm </p><p><strong>‍</strong> </p><p>‍<strong>Restaurant is Open 5pm - 10pm for dinner before or after your showtime: </strong></p><p><strong>‍</strong>Advance Ticket Holders can now automatically make dinner table reservations for the Dining Room online via OpenTable.com</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://snugjazz.com/tm-event/lawrence-sieberths-winter-solstice-with-tony-dagradi-pedro-segundo/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a38d43dfeb11fdc96ee3b41",
+              "6a3dbe6a496c109a25be6519",
+              "6aef4ee73b038cb069fbe69c"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.20_sieberth_lawrence_winter_solstice_reflections",
+            "slug": "no-26-12-20-sieberth-lawrence-winter-solstice-reflections",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "experimental jazz",
+              "contemporary jazz",
+              "ambient"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f2968ddf5c250040b87b9",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-13T23:25:28.546Z",
+          "lastUpdated": "2026-12-13T23:25:28.546Z",
+          "createdOn": "2026-12-13T23:25:28.546Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Masakowski Family Annual Christmas Special",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-20T00:00:00.000Z",
+            "event-time": "7pm & 9pm",
+            "event-description": "<p>New Orleans guitarist, educator, inventor and emeritus chair of the UNO School of Music, <strong><em>Steve Masakowski</em></strong> is joined by his musical family, daughter and vocalist <strong><em>Sasha Masaskowski</em></strong><em>,</em> son and bassist <strong><em>Martin Masaskowski</em></strong>, plus an all-star cast of chosen New Orleans family.</p><p>Tonight, the family presents their Christmas special. </p><p>‍</p><p>‍<strong>Shows at 7:00pm &amp; 9:00pm </strong> </p><p>Doors at 6:30pm &amp; 8:30pm &nbsp;</p><p>‍</p><p>‍<strong>Restaurant is Open 5pm - 10pm for dinner before or after your showtime: </strong></p><p><strong>‍</strong>Advance Ticket Holders can now automatically make dinner table reservations for the Dining Room online via OpenTable.com</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://snugjazz.com/tm-event/masakowski-family-christmas-show/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6b15d6bf3229ecf3d4f85a13"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.19_masakowski_family_christmas",
+            "slug": "no-26-12-19-masakowski-family-christmas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "holiday music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f2883e39a4497b24a5ae1",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-13T23:21:39.227Z",
+          "lastUpdated": "2026-12-13T23:21:39.227Z",
+          "createdOn": "2026-12-13T23:21:39.227Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Jason Marsalis presents The Music of TV Holiday Specials",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-18T00:00:00.000Z",
+            "event-time": "7pm & 9pm",
+            "event-description": "<p><strong><em>Jason Marsalis</em> </strong>is the youngest son of piano patriarch and jazz luminary Ellis Marsalis Jr. &nbsp;Upon the presentation of their NEA Jazz Masters Award in 2011, The Marsalis' were declared \"America's First Family of Jazz\". &nbsp;In addition to his renown as a drummer, Jason is also a respected vibraphonist whose 2018 release <em>\"Melody Reimagined'' </em>with his 21st Century Trad Band rose swiftly to the top of the Billboard jazz chart. With a fire in his heart and a passion for the music, his will to swing has never been more resolute. The maturity and the command Jason possesses over his music is clearly evident to those who have heard or seen him. <br><br>Tonight, Jason Marsalis presents the <strong><em>TV Holiday Special Music Extravaganza</em></strong> featuring favorites like <em>Rudolph the Red-Nosed Reindeer</em>, <em>It's the Great Pumpkin, Charlie Brown, A Garfield Christmas,</em> and many more!<br><br><strong><em>This performance features:</em></strong><br>Jason Marsalis - drums<br>Christien Bold - vocals<br>Oscar Rossignoli - piano<br>Jason Stewart - bass</p><p>‍</p><p>‍<strong>Shows at 7:00pm &amp; 9:00pm</strong> </p><p>Doors at 6:30pm &amp; 8:30pm </p><p>‍</p><p>‍<strong>Restaurant is Open 5pm - 11pm for dinner before or after your showtime: </strong></p><p><strong>‍</strong>Advance Ticket Holders can now automatically make dinner table reservations for the Dining Room online via OpenTable.com</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://snugjazz.com/tm-event/jason-marsalis-presents-the-music-of-tv-christmas-specials/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6b15d6bf3229ecf3d4f85a13"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.17_marsalis_jason_christmas_TV_specials_music",
+            "slug": "no-26-12-17-marsalis-jason-christmas-tv-specials-music",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "holiday music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b1f26e841c9636a46ee80e7",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-13T23:14:48.022Z",
+          "lastUpdated": "2026-12-13T23:14:48.022Z",
+          "createdOn": "2026-12-13T23:14:48.022Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Gerald T. Watkins Jr. presents A Charlie Brown Christmas ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-16T00:00:00.000Z",
+            "event-time": "7PM & 9PM",
+            "event-description": "<p><strong><em>Gerald T. Watkins, Jr.</em></strong> is a drummer/percussionist originally from Norfolk, VA currently based in New Orleans, LA. He received his Bachelor of Science in Music from Norfolk State University and his Masters of Music from Florida State University. He has performed nationally and internationally with a plethora of musicians including members of Marsalis family (Ellis, Delfeayo, and Jason), the New Orleans Jazz Orchestra (NOJO), Dee Dee Bridgewater, Eric Benét, Ledisi, and many others. He is also a member of The Saturn Quartet. In addition to performing, Gerald loves to teach privately and mentor many of New Orleans’ young, creative minds. </p><p>Tonight, Watkins presents<strong><em> \"A Charlie Brown Christmas,\" </em></strong>featuring the music of <strong><em>V</em></strong><strong><em>ince Gauraldi.</em></strong> The 1965 television special was the defining moment of Vince's career, and its success led to a long-term collaboration between Guaraldi and <strong>Peanuts</strong> creator Charles M. Schulz, cementing Guaraldi as the musical voice of the franchise for the next decade. More importantly, the album became one of the best-selling jazz records of all time. </p><p><strong><em>Tonight's performance features: </em></strong></p><p>Gerald T Watkins Jr - drums </p><p>Chris Coreil - piano </p><p>Nick Salcido- bass </p><p>Christos Melios - guitar </p><p>+&nbsp;Special Guests: </p><p>Trevarri- saxophone </p><p>Roderick Harper- vocals </p><p>‍</p><p>‍<strong>Shows at 7:00pm &amp; 9:00pm </strong></p><p>Doors at 6:30pm &amp; 8:30pm </p><p><strong>‍</strong>Restaurant is Open 5pm - 10pm for dinner before or after your showtime<strong>: </strong></p><p><strong>‍</strong>Advance Ticket Holders can now automatically make dinner table reservations for the Dining Room online <a href=\"http://opentable.com/\">via OpenTable.com</a></p>",
+            "button-text": "TICKETS",
+            "button-link": "https://snugjazz.com/tm-event/gerald-t-watkins-jr-presents-charlie-brown-christmas/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6b15d6bf3229ecf3d4f85a13"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.15_watkins_gerald_charlie_brown_christmas",
+            "slug": "no-26-12-15-watkins-gerald-charlie-brown-christmas",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "holiday music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b1c65d0ebb14d7f07f63104",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
