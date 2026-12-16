@@ -1,12 +1,98 @@
 {
-  "fetchedAt": "2026-12-15T18:40:48.065Z",
+  "fetchedAt": "2026-12-16T08:07:22.755Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4563,
+      "itemCount": 4565,
       "items": [
+        {
+          "id": "6b21aae15f1f6c6466271bf7",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-15T21:10:59.806Z",
+          "lastUpdated": "2026-12-15T21:10:59.806Z",
+          "createdOn": "2026-12-15T21:02:25.383Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Winter Jazzfest: Brooklyn Marathon Afterparty",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "6affcef1a5c6bd4ee3170cd3",
+            "venue": "6a199afc96df4f62c2da2655",
+            "start-date": "2027-01-17T03:30:00.000Z",
+            "event-time": "10:30PM – 2:30AM",
+            "event-description": "<p>Winter Jazzfest’s exciting Brooklyn Marathon once again transforms Williamsburg into a living map of sound, with sound waves pulsing through Williamsburg and Bushwick, and finally ending the night with the <strong>BK Marathon Afterparty </strong>at Cafe Erzulie. The afterparty, presented by the JGI, features<strong> Late4dinner &amp; The Family, The Circle feat. Peter Collins and ClassicNewWave</strong>.</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://tickets.venuepilot.com/e/marathon-winter-jazzfest-2027-2027-01-12-winter-jazzfest-new-york-28f7cf",
+            "tags": [
+              "6af690b23cb699bffd58565b"
+            ],
+            "thumbnail": {
+              "fileId": "6b21aa13d37d8e1ad7836671",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b21aa13d37d8e1ad7836671_WJF2027_CafeErzulie_Schedule_Brooklyn_1080x1350.png",
+              "alt": null
+            },
+            "name": "ny_2027.01.16_winter_jazzfest_brooklyn_marathon_afterparty",
+            "slug": "ny-2027-01-16-winter-jazzfest-brooklyn-marathon-afterparty",
+            "city-name": "NYC",
+            "feature-name": "JGI LIVE",
+            "category-name": "Live Show + DJ Set ",
+            "category-link": null,
+            "venue-name": "Cafe Erzulie",
+            "venue-link": "https://www.cafeerzulie.com/",
+            "tags-name": [
+              "Festival"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b218b509fb91de0c71f2a57",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-15T18:54:01.301Z",
+          "lastUpdated": "2026-12-15T18:54:01.301Z",
+          "createdOn": "2026-12-15T18:47:44.671Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "[Winter Jazzfest 2027] COLLECTIVE RADIANCE: Burnt Sugar The Arkestra Chamber, Damon Locks Black Monument Ensemble / Jimetta Rose presents METTASUN / Victor Campbell / aja monet",
+            "city": "44424b8b22ba115f8f892c62ff807f18",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69174d0aef1d60bc1e40c9f0",
+            "venue": "6a2f18997b5b07887569c7bd",
+            "start-date": "2027-01-12T23:30:00.000Z",
+            "event-time": "6:30PM",
+            "event-description": "<p>The theme of this year’s <strong>Winter Jazzfest</strong>, Collective Radiance, revolves around the belief that a community of musicians and listeners creates something greater than the sum of its parts, a shared energy that sustains the whole ecosystem around it. Featuring Burnt Sugar The Arkestra Chamber: The Flyboy Conductions &amp; Readings Part One, Victor Campbell, Damon Locks Black Monument Ensemble, Jimetta Rose presents METTASUN, and aja monet.</p><p>While Winter Jazzfest has always reflected the New York City jazz scene, in 2027 we open our stages to the communities that sustain the music in cities across the country, inviting artists to bring the energies of their spaces to New York audiences. This evening celebrates music communities whose shared commitment to the arts radiate far beyond their birthplaces, as vital elements of healthy collective live-music ecosystems.</p><p>This evening is presented in association with Jazz Genesis Initiative (JGI) and Dada Strain.</p><p>‍</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://tickets.venuepilot.com/e/collective-radiance-damon-locks-black-monument-ensemble-jimetta-rose-presents-mettasun-victor-campbel-8b26d7",
+            "tags": [
+              "6af690b23cb699bffd58565b"
+            ],
+            "thumbnail": {
+              "fileId": "6b218a13f922d420677e27da",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b218a13f922d420677e27da_WJF%201.12.png",
+              "alt": null
+            },
+            "name": "ny_2027.01.12_winter_jazzfest_collective_radiance",
+            "slug": "ny-2027-01-12-winter-jazzfest-collective-radiance",
+            "city-name": "NYC",
+            "feature-name": "JGI LIVE",
+            "category-name": "Performance",
+            "category-link": null,
+            "venue-name": "Roulette",
+            "venue-link": "https://roulette.org/",
+            "tags-name": [
+              "Festival"
+            ],
+            "tags-link": [
+              null
+            ]
+          }
+        },
         {
           "id": "6b203e875bf0a758446b367f",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
