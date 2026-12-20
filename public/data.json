@@ -1,12 +1,741 @@
 {
-  "fetchedAt": "2026-12-20T19:06:07.146Z",
+  "fetchedAt": "2026-12-20T20:38:22.319Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4771,
+      "itemCount": 4785,
       "items": [
+        {
+          "id": "6b283c758830601a4e92ef17",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:37:09.472Z",
+          "lastUpdated": "2026-12-20T20:37:09.472Z",
+          "createdOn": "2026-12-20T20:37:09.472Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall All-Stars feat. Shannon Powell",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-26T22:00:00.000Z",
+            "event-time": "5:00PM - 8:45PM",
+            "event-description": "<p>Renowned New Orleans drummer <strong><em>Shannon Powel</em>l</strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets. </p><p>Join <strong>Shannon Powell </strong>and his <strong>Preservation All-Stars</strong> for an evening of Traditional New Orleans Music.</p><p><strong><em>Shannon Powell</em></strong> grew up in New Orleans’s Tremé neighborhood, where brass bands and second lines passed by his house. Drawn to the drummers he saw in those parades, he was playing drums at his church when he was six. Legendary jazzman Danny Barker recruited Powell to play in the Fairview Baptist Church Band while he was in grade school, and by age fourteen he played professionally with Danny Barker’s Jazz Hounds.</p><p>Preservation Hall director Ben Jaffe recalls, “My dad used to get Shannon’s grandmother to bring him over by the Hall at night to listen to Cie Frazier, Louis Barbarin, Alonzo Stewart, and Freddie Kohlman. . . . By the time I graduated high school, Shannon was touring and recording with Harry Connick Jr. I remember the first time I saw Shannon at Madison Square Garden with Harry’s big band and not believing my eyes. I was so proud of him.” Powell has recorded with Ellis Marsalis, Jason Marsalis, Leroy Jones, Nicholas Payton, and Donald Harrison Jr. and played with Diana Krall, Earl King, Dr. John, Marcus Roberts, John Scofield, and Wynton Marsalis and the Jazz at Lincoln Center Orchestra. Each week, Powell delights Preservation Hall’s audience by leading a spirited, inspired ensemble.</p><p>‍</p><p><strong>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.26_powell_shannon_PHAS",
+            "slug": "no-26-12-26-powell-shannon-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283bc306135c84c02a8b52",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:34:11.416Z",
+          "lastUpdated": "2026-12-20T20:34:11.416Z",
+          "createdOn": "2026-12-20T20:34:11.416Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall Legacy Band feat. Gregg Stafford",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-27T22:00:00.000Z",
+            "event-time": "5:00PM - 8:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Gregg Stafford</strong> leads the Preservation Hall Legacy Band for 4 separate ticketed 45-Minute sets. </p><p>‍</p><p>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.27_stafford_gregg_PHLB",
+            "slug": "no-26-12-27-stafford-gregg-phlb",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283b9084a6bf27739dd71e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:33:20.873Z",
+          "lastUpdated": "2026-12-20T20:33:20.873Z",
+          "createdOn": "2026-12-20T20:33:20.873Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Leroy Jones & The Preservation Jazz Masters ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-27T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>THIS&nbsp;AFTERNOON, the &nbsp;Preservation Hall Legacy Band performs 2 special sets with renowned New Orleans trumpeter, <strong>Leroy Jones,</strong> as part of the NOLAxNOLA&nbsp;citywide Fall festival of New Orleans music venues. </p><p>‍</p><p>Join <strong>Leroy Jones</strong> and the <strong>Preservation Jazz Masters</strong> for an evening of Traditional New Orleans Music: </p><p>Born in 1958, trumpeter <strong>Leroy Jones</strong> was raised in New Orleans’s Seventh Ward. He started playing cornet at St. Leo the Great Elementary School and soon got a trumpet. When he was twelve, his neighbor Danny Barker heard him practicing and recruited him for the Fairview Baptist Church Band, which Jones later led. Sometimes after finishing Fairview gigs in the French Quarter, Jones and his bandmates would stop by Preservation Hall to listen.</p><p>Jones went on to play with Harry Connick Jr. and His Orchestra and become a member of the New Orleans Jazz Hall of Fame. Trumpeter and composer Terence Blanchard remembers growing up around Jones: “He was the guy that was well ahead of his time. He played with a command and maturity that is still unmatched. When I listened to him play I always imagined myself having that tone, or his sense of phrasing, and definitely his sense of rhythm. He was and still is my hero.” These days, when he’s not on tour, Jones leads his own band at the Hall each week, delighting audiences with his impeccable technique, modern swing, and warm, gentle voice. He is married to Hall trombonist Katja Toivola.</p><p>‍</p><p><strong>SHOWTIMES:&nbsp;</strong></p><p>2:30pm &amp; 3:45pm</p><p>All Ages </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/events/nolaxnola-the-preservation-all-stars-ft-leroy-jones/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d97dc2feaaf8b3f175efa",
+              "6a3db10d06a35758469acd07",
+              "6a3dc9a31d702c15e46d73e2",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.27_preservation_hall_with_leroy_jones",
+            "slug": "no-26-12-27-preservation-hall-with-leroy-jones",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "soul",
+              "R&B",
+              "jazz fusion",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283b4bda5e04fa48b6d4a8",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:32:11.059Z",
+          "lastUpdated": "2026-12-20T20:32:11.059Z",
+          "createdOn": "2026-12-20T20:32:11.059Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Preservation Hall Legacy Band feat. Wendell Brunious",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-26T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Wendell Brunious</strong> leads the Preservation Legacy Band for 2 separate ticketed 45-Minute sets. </p><p>‍</p><p>Join <strong>Wendell Brunious </strong>and his <strong>Preservation Hall Legacy Band</strong> for an afternoon of Traditional New Orleans Music.</p><p>Trumpeter and vocalist <strong>Wendell Brunious</strong> boasts a towering musical family tree primarily flowered with trumpets. He is the son of trumpet master John “Picket” (or “Picky”) Brunious Sr. and Nazimova “Chinee” Santiago, the niece of guitarist/banjoist Willie Santiago.</p><p>Brunious believes what’s considered the <strong>“Brunious sound” </strong>all began with his father’s influence. <em>“When my father first started to develop as a trumpet player was in an era before amplification, so you had to play loud enough to hear yourself and to be heard in the band. I kind of think that’s where what some people call the Brunious sound kind of started. That ‘sound’ is being able to interpret ballads when you are also trying to hear the actual words coming out of the end of the trumpet. What was important was the tone, playing in tune, and being able to play nice ballads—not just fast stuff. My daddy used to say this: ‘If you don’t know the melody, you don’t know the song. ‘Bourbon Street Parade,’ ‘Paul Barbarin’s Second Line,’ ‘Hold that Tiger’ and a million other songs have the same form but what segregates the tunes is the melody.”</em></p><p>The talented and dedicated Wendell Brunious credits some of his early development to having worked with the <strong>Olympia Brass Band </strong>under the direction of his cousin, bandleader/saxophonist <strong>Harold Dejan.</strong> Extremely knowledgeable in the music’s tradition and history, Brunious enjoys sprinkling his conversation with advisory quotes from his father and other artists who have crossed his musical path through his decades-long career.</p><p>‍</p><p><strong>Sets at 2:30pm &amp;3:45pm </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.26_brunious_wendell_PHLB",
+            "slug": "no-26-12-26-brunious-wendell-phlb",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283af1d700251860b94f6e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:30:41.452Z",
+          "lastUpdated": "2026-12-20T20:30:41.452Z",
+          "createdOn": "2026-12-20T20:30:41.452Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with the Preservation Hall All-Stars feat. Branden Lewis",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-23T22:00:00.000Z",
+            "event-time": "5:00PM - 9:30PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong><em>Branden Lewis</em></strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets. </p><p><strong>Branden Lewis</strong> was raised playing trumpet: in church, in his school marching bands, and one of the top youth orchestras in Los Angeles. <em>“I have music in my heart and soul. I never planned on playing music for a living – I just always loved playing the trumpet.” </em><strong>His grandfather</strong> <strong>James Victor Lewis</strong> is a Grammy award-winning saxophone player, famous for his role in one of New Orleans’ most iconic early R&amp;B bands, <strong>Lil Millet and His Creoles</strong>. <em>“He moved to Los Angeles around 1960 in an attempt to escape some of the bitter realities of being a Black man in Louisiana at that time. Even though I grew up in Los Angeles, Grandpa never let us forget that we were from New Orleans.”</em></p><p>In <strong>2012</strong> Branden moved to New Orleans to discover a career as a full-time musician, and was immediately taken under the wing of <strong>Delfeayo Marsalis</strong>, performing with him at Frenchmen Street’s “modern jazz proving ground” – <strong>Snug Harbor.</strong> Since recording on <strong>Bobby Rush</strong>’s 2014 Grammy-nominated record with <strong>Dr. John</strong>, <strong><em>\"Decisions,\"</em></strong><em> </em>co-founding the international <strong>Trumpet Mafia</strong> collective with Ashlin Parker, touring with the New Orleans Jazz Orchestra; recording his first album as a bandleader –<strong><em> \"BLQ\"</em></strong> – and joining the Preservation Hall Jazz Band in <strong>2016</strong>, he has collaborated and performed alongside Stevie Wonder, Dee Dee Bridgewater, Arcade Fire, Chance the Rapper, Jon Batiste, Reggie Watts, Dave Matthews, Corinne Bailey Rae, Foo Fighters and many more.</p><p>‍</p><p>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.23_lewis_branden_PHAS_creole_xmas",
+            "slug": "no-26-12-23-lewis-branden-phas-creole-xmas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283a7fdb123358414b50d0",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:28:47.682Z",
+          "lastUpdated": "2026-12-20T20:28:47.682Z",
+          "createdOn": "2026-12-20T20:28:47.682Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas Day with the Preservation Hall All-Stars feat. Mark Braud",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-25T22:00:00.000Z",
+            "event-time": "5:00PM - 9:30PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong>Mark Braud</strong> leads the Preservation Hall All-Stars band for 4 separate ticketed 45-Minute sets featuring their annual<strong><em> Créole Christmas Day</em></strong> shows!&nbsp;</p><p>Join <strong>Mark Braud </strong>and his <strong>Preservation All-Stars </strong>for an evening of Traditional New Orleans Music: </p><p>Born in 1973 into the musical <strong>Brunious</strong> and <strong>Santiago</strong> families,<strong> Mark Braud</strong> always wanted to be an entertainer. At age twelve, <strong>his uncle Wendell Brunious</strong> gave Braud a cornet, and soon after that he began playing jazz with <strong>Nicholas Payton</strong>. He recalls,<em> “I had always listened to my uncles and my grandfather [composer/trumpeter John ‘Picket’ Brunious Sr.]. . . . But when I started meeting younger guys who were into music, it was an inspiration for me to play jazz and get more into listening to records.”</em> Braud started his career with the <strong>Olympia Kids</strong>, an offshoot of the Olympia Brass Band for younger musicians, and soon began gigging, recording, and touring with New Orleans legends, including the Original Tuxedo Jazz Band, Eddie Bo, Henry Butler, Harry Connick Jr., and Dr. Michael White.</p><p>Braud began playing at the Hall when he was thirty-four, and he says a lot of people comment on how young he is. “But at some point,” says Braud, “all the other guys were young, too.” Still, the talk around the Hall is that Braud has filled his uncle John’s spot with the grace of a much older gentleman. He even tells “old man jokes.” Hall director Ben Jaffe notes, <em>“His uncles, Wendell Brunious and the late John Brunious, were both leaders of the Preservation Hall Band. . . . Mark recorded a wonderful tribute to his grandfather, ‘Hot Sausage Rag,’ a compilation of his grandfather’s compositions.”</em></p><p>‍</p><p>‍</p><p><strong>Sets at 5:00pm, 6:15pm, 7:30pm, and 8:45pm </strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.25_creole_christmas_PHAS_mark_braud",
+            "slug": "no-26-12-25-creole-christmas-phas-mark-braud",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b2839cd3ad45bc55856550e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:25:49.470Z",
+          "lastUpdated": "2026-12-20T20:25:49.470Z",
+          "createdOn": "2026-12-20T20:25:49.470Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas Eve with the Preservation Hall All-Stars",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-24T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>The Preservation Hall All-Stars band play a special Créole Christmas Eve show for 2 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong><em>Sets at 2:30pm &amp;&nbsp;3:45pm </em></strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.24_creole_christmas_eve_PHAS",
+            "slug": "no-26-12-24-creole-christmas-eve-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b28396a823d3e78ab1cad44",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:24:10.616Z",
+          "lastUpdated": "2026-12-20T20:24:10.616Z",
+          "createdOn": "2026-12-20T20:24:10.616Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with the Preservation Hall All-Stars feat. Mark Braud",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-23T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong><em>Mark Braud</em></strong> leads the Preservation Hall All-Stars band for 2 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong><em>Sets at 2:30pm &amp;&nbsp;3:45pm </em></strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.23_braud_mark_PHAS_xmas",
+            "slug": "no-26-12-23-braud-mark-phas-xmas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b2838d2d700251860b8e1b0",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:21:38.052Z",
+          "lastUpdated": "2026-12-20T20:21:38.052Z",
+          "createdOn": "2026-12-20T20:21:38.052Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Créole Christmas with the Preservation Hall All-Stars feat. Kevin Louis",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318f2aaf8c17900974089f",
+            "start-date": "2026-12-21T19:30:00.000Z",
+            "event-time": "2:30PM & 3:45PM",
+            "event-description": "<p>Renowned New Orleans trumpeter <strong><em>Kevin Louis</em></strong> leads the Preservation Hall All-Stars band for 2 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong><em>Sets at 2:30pm &amp;&nbsp;3:45pm </em></strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.preservationhall.com/calendar/",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8",
+              "698171062ef8be261a524675"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.21_louis_kevin_PHAS",
+            "slug": "no-26-12-21-louis-kevin-phas",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Preservation Hall",
+            "venue-link": "https://www.preservationhall.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz",
+              "All ages"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b2837b69b2976f6f23134c3",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:16:54.970Z",
+          "lastUpdated": "2026-12-20T20:16:54.970Z",
+          "createdOn": "2026-12-20T20:16:54.970Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Happy Hour with the Nick Solnick Trio",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-27T21:00:00.000Z",
+            "event-time": "4:00PM - 5:30PM (FREE)",
+            "event-description": "<p>Snug Weekend Happy Hour Series featuring:&nbsp;</p><p><strong><em>NICK&nbsp;SOLNICK&nbsp;TRIO</em></strong></p><p>It is said that the best drummers are well-rounded musicians. <strong><em>Nick Solnick</em> </strong>seeks to embody this ideal. As a New Orleans drummer with a passion for all genres, Nick invites you to experience his latest Trio Project, which spans a wide array of styles, moods, and arrangements. Having been a fixture in the local music scene since his teenage years, Nick has had the opportunity to perform across the globe and has collaborated with notable artists such as Wendell Brunious, Mark Braud, Ronell Johnson, Sasha and Steve Masakowski, Shamarr Allen, and Flow Tribe.</p><p>‍</p><p>3:30pm Doors </p><p><strong>4:00pm - 5:30pm Show </strong></p><p><strong><em>* This set is FREE and open to the public as part of Snug Harbor's FREE HAPPY HOUR SERIES</em></strong><em> *</em></p><p>‍<br><br>This is a free performance with no ticketing. &nbsp;Seating is on a first-come, first-served basis only.<br><br><strong>Bar Opens at 3:30pm for beverages. Restaurant is Open 5pm - 11pm for dinner after the set.</strong></p><p>Youth 13+ are permitted if accompanied for the entire set by a parent or guardian.</p><p>‍</p><p>Music Room is CLOSED 5:30pm - 6:30pm, and re-opens at 6:30pm for Ticketed 7pm Show Seating.</p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.ticketweb.com/event/nick-solnick-trio-snug-harbor-jazz-bistro-tickets/15067413",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "698171062ef8be261a52467b",
+              "6a3dc0500a022a5481a97926",
+              "6a3dc06345e26029b72db5fc",
+              "6a38c5fc888935521812a4b0"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.27_solnick_nick_trio",
+            "slug": "no-26-12-27-solnick-nick-trio",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "No Cover",
+              "classic jazz",
+              "swingin' jazz",
+              "modern jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b28372e7575d97dfc604306",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:14:38.873Z",
+          "lastUpdated": "2026-12-20T20:14:38.873Z",
+          "createdOn": "2026-12-20T20:14:38.873Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Happy Hour with the Wes Anderson IV Trio",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-26T21:00:00.000Z",
+            "event-time": "4:00PM - 5:30PM (FREE)",
+            "event-description": "<p>Snug Weekend Happy Hour Series featuring:&nbsp;</p><p><strong><em>WES&nbsp;ANDERSION&nbsp;IV&nbsp;TRIO&nbsp;</em></strong></p><p><strong><em>Wes Anderson</em></strong> is a New Orleans–based trombonist known for his warm tone, deep swing, and strong roots in the city’s jazz tradition. A versatile performer, he is equally at home in traditional New Orleans jazz, swing, brass band music, and modern styles. Anderson has performed with notable artists and ensembles including <strong>Delfeayo Marsalis and the Uptown Jazz Orchestra</strong>, earning a reputation as a reliable and expressive collaborator on stages throughout the city. Deeply grounded in New Orleans culture and community, his playing reflects the city’s rich musical lineage while bringing his own voice to every performance.</p><p><strong><em>This performance features: </em></strong></p><p>Wes Anderson IV - trombone, vocals </p><p>Ben Perrine - drums </p><p>Craig Kowalski - bass</p><p>‍</p><p>3:30pm Doors </p><p><strong>4:00pm - 5:30pm Show </strong></p><p><strong><em>* This set is FREE and open to the public as part of Snug Harbor's FREE HAPPY HOUR SERIES</em></strong><em> *</em></p><p>‍<br><br>This is a free performance with no ticketing. &nbsp;Seating is on a first-come, first-served basis only.<br><br><strong>Bar Opens at 3:30pm for beverages. Restaurant is Open 5pm - 11pm for dinner after the set.</strong></p><p>Youth 13+ are permitted if accompanied for the entire set by a parent or guardian.</p><p>‍</p><p>Music Room is CLOSED 5:30pm - 6:30pm, and re-opens at 6:30pm for Ticketed 7pm Show Seating.</p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.ticketweb.com/event/wes-anderson-iv-trio-snug-harbor-jazz-bistro-tickets/15061303",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "698171062ef8be261a52467b",
+              "6a3dc0500a022a5481a97926",
+              "6a3dc06345e26029b72db5fc",
+              "6a38c5fc888935521812a4b0"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.26_IV_anderson_wes_trio",
+            "slug": "no-26-12-26-iv-anderson-wes-trio",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "No Cover",
+              "classic jazz",
+              "swingin' jazz",
+              "modern jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b28360d9ad3fcda6600638f",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:09:49.007Z",
+          "lastUpdated": "2026-12-20T20:09:49.007Z",
+          "createdOn": "2026-12-20T20:09:49.007Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Happy Hour with Phil Degruy & Sasha Elliahna Durta",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-23T21:30:00.000Z",
+            "event-time": "4:30PM - 5:30PM (FREE)",
+            "event-description": "<p><em>Jazz Foundation of America presents</em></p><p>Snug Wednesdays Happy Hour Series featuring:&nbsp;</p><p><strong><em>Phil Degruy &amp; Sasha Elliahna Durta</em></strong></p><p><strong><em>Phil DeGruy</em></strong><em> </em>is a true gem in the world of music, seamlessly blending technical brilliance with boundless creativity and humor. His custom-built <strong><em>\"guitarp,\"</em></strong> an ingenious fusion of an electric guitar and electric harp, sets him apart as a singular force in the guitar world. Whether playing solo or collaborating with fellow virtuosos like Cranston Clements, Jimmy Robinson, and John Rankin, DeGruy's performances are always a journey of musical innovation and entertainment. With accolades from guitar legends like Danny Gatton and Larry Coryell, DeGruy's artistry continues to leave an indelible mark. His ability to intertwine wit and musical prowess ensures that his performances are as engaging as they are virtuosic. &nbsp;</p><p>This afternoon, he's joined by vocalist and performer <strong><em>Sasha Elliahna Durta.</em></strong></p><p>‍</p><p>4:00pm Doors </p><p><strong>4:30pm - 5:30pm Show </strong></p><p><strong><em>* This set is FREE and open to the public as part of Snug Harbor's FREE HAPPY HOUR SERIES</em></strong><em> *</em></p><p>‍<br><br>This is a free performance with no ticketing. &nbsp;Seating is on a first-come, first-served basis only.<br><br><strong>Bar Opens at 4:00pm for beverages. Restaurant is Open 5pm - 11pm for dinner after the set.</strong></p><p>Youth 13+ are permitted if accompanied for the entire set by a parent or guardian.</p><p>‍</p><p>Music Room is CLOSED 5:30pm - 6:30pm, and re-opens at 6:30pm for Ticketed 7pm Show Seating.</p>",
+            "button-text": "DETAILS",
+            "button-link": "https://www.ticketweb.com/event/phil-degruy-sasha-elliahna-snug-harbor-jazz-bistro-tickets/15064133",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "698171062ef8be261a52467b",
+              "6a3832d81051ca44000ec45e",
+              "6b09b74a62467b62dd2e52b7",
+              "6b2835eed86b2981466de1b8"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.23_degruy_phil_duo_HH",
+            "slug": "no-26-12-23-degruy-phil-duo-hh",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "No Cover",
+              "jazz",
+              "alt-jazz",
+              "avant-garde jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283478c3848a9b21a31eeb",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:03:04.379Z",
+          "lastUpdated": "2026-12-20T20:03:04.379Z",
+          "createdOn": "2026-12-20T20:03:04.379Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Astral Project: \"Secret Sky\" Record Release",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-28T00:00:00.000Z",
+            "event-time": "7PM & 9PM",
+            "event-description": "<p>Modern jazz quartet from New Orleans founded in 1978, the <strong><em>Astral Project</em> </strong>has delighted audiences around the world for <em>more than 40 years now</em> with its unique brand of cutting edge improvisation and near telepathic interplay over deep New Orleans’ grooves. A devoted student of Eastern philosophy, Dagradi coined the band name as a reflection of the group’s quest for a higher plane of experience. <em>&nbsp;Rolling Stone Magazine</em> describes Astral Project as <em>\"ECM-style grace with New Orleans humidity.\"</em></p><p><strong><em>TONIGHT!</em></strong><em>&nbsp;Astral Project presents their brand new album, </em><strong><em>\"SECRET&nbsp;SKY\"</em></strong><em> live for the first time, for their record release show. </em><br><br><strong><em>Tonight's performance features:</em></strong><br>Tony Dagradi -saxophone<br>Steve Masakowski - guitar<br>James Singleton - bass<br>John Vidacovich - drums </p><p>‍</p><p><strong>Shows at 7:00pm &amp; 9:00pm<br></strong>Doors at &nbsp;6:30pm &amp; 8:30pm</p><p>‍</p><p><strong>Restuarant is Open 5pm - 10pm for dinner before or after your showtime: </strong></p><p><strong>‍</strong>Advance Ticket Holders can now automatically make dinner table reservations for the Dining Room online <a href=\"http://opentable.com/\" target=\"_blank\">via OpenTable.com</a></p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.ticketweb.com/event/astral-project-record-release-party-snug-harbor-jazz-bistro-tickets/15064123",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a38c5fc888935521812a4b0",
+              "6a3dbe6a496c109a25be6519",
+              "6a38d43dfeb11fdc96ee3b41",
+              "6a5409ce2bdfdb9477100a0b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.27_astral_project_secret_sky_record_release",
+            "slug": "no-26-12-27-astral-project-secret-sky-record-release",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "modern jazz",
+              "contemporary jazz",
+              "experimental jazz",
+              "psychedelia"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b2833207575d97dfc5f0ae9",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T19:57:20.882Z",
+          "lastUpdated": "2026-12-20T19:57:20.882Z",
+          "createdOn": "2026-12-20T19:57:20.882Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Davisito's Afro-Cuban Jazz",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-27T00:00:00.000Z",
+            "event-time": "7PM & 9PM",
+            "event-description": "<p>Cuban trumpeter<strong> <em>David “Davisito” Navarro</em>,</strong> a rising voice in modern Cuban jazz now based in New Orleans, is known for his versatility, charisma, and collaborations with artists like Emilio Morales, El Niño y la Verdad, and José Alberto “El Canario.” Since relocating in 2023, he’s become a regular presence with groups including the New Orleans Jazz Orchestra and Delfeayo Marsalis’ Uptown Jazz Orchestra, with performances that frequently sell out at Snug Harbor. </p><p>This performance is presented in partnership with the <strong><em>CubaNOLA Arts Collective.</em></strong></p><p><strong><em>Tonight’s performance features:</em></strong></p><p><strong><em>‍</em></strong><br>David \"Davisito\" Navarro - trumpet, vocals and timbales</p><p>Oscar Rossignoli - piano </p><p>Yusa - bass <br>Jafet Perez - drums<br><br>+&nbsp;Special Guest: Alexey Marti<br> </p><p><strong>Shows at 7:00pm &amp; 9:00pm </strong><br>Doors at 6:30pm &amp; 8:30pm </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.ticketweb.com/event/davisitos-afro-cuban-jazz-snug-harbor-jazz-bistro-tickets/15061263",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3d9097305f37f9c96853be",
+              "6af69273a37201f0bbacb8a3",
+              "6a3832d81051ca44000ec45e",
+              "6a3d90a72a61bee173063f0b"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.26_davisito_afro_cuban_jazz",
+            "slug": "no-26-12-26-davisito-afro-cuban-jazz",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "Cuban jazz",
+              "Afro-Cuban Jazz",
+              "jazz",
+              "Cuban music"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b2831c6189ccba3c5d4c34b",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T19:51:34.700Z",
+          "lastUpdated": "2026-12-20T19:51:34.700Z",
+          "createdOn": "2026-12-20T19:51:34.700Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Dr. Michael White & The Original Liberty Jazz Band ",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": null,
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a1385be6a7695c7cb52d9c0",
+            "start-date": "2026-12-23T00:00:00.000Z",
+            "event-time": "7PM & 9PM",
+            "event-description": "<p><strong><em>Dr. Michael White</em></strong> is a renowned clarinetist, bandleader, composer, historian, and educator regarded as a leading authority of traditional New Orleans jazz. In 2015 he produced and performed on <em>New Orleans Brass Bands: Through the Streets of the City</em> for the Smithsonian Institution and has served as a guest director for Jazz at Lincoln Center . &nbsp;Formerly a senior professor of African American music at Xavier University of Louisiana, White has toured internationally for more than three decades and recorded with Wynton Marsalis, Eric Clapton, Taj Mahal, Paul Simon, and Marianne Faithfull. He was named Chevalier of Arts &amp; Letters by the French government (1995), received the Heritage Fellowship from the National Endowment for the Arts (2008), was honored as \"Humanist of the Year\" by the Louisiana Endowment for the Humanities (2010), and was repeatedly recognized as \"Clarinetist of the Year\" by OffBeat Magazine.</p><p>‍<strong>Shows at 7:00pm &amp; 9:00pm </strong></p><p>Doors at 6:30pm &amp; 8:30pm</p><p>‍</p><p><strong>Restuarant is Open 5pm - 10pm for dinner before or after your showtime : </strong></p><p><strong>‍</strong>Advance Ticket Holders can now automatically make dinner table reservations for the Dining Room online via OpenTable.com </p><p>Advance Ticket-Holders can also make table reservations for dinner in the restaurant next door by Emailing <strong>reservations@snugjazz.com</strong> after your tickets have been purchased online for the Music Room. Dinner Service without Advance Concert Tickets is first-come, first-served based on availability upon arrival. </p>",
+            "button-text": "TICKETS ",
+            "button-link": "https://www.ticketweb.com/event/dr-michael-whites-liberty-jazz-snug-harbor-jazz-bistro-tickets/15064043",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3d8dccfbaf1d80d9b7c0e8"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.22_white_michael_dr_liberty",
+            "slug": "no-26-12-22-white-michael-dr-liberty",
+            "city-name": "NOLA",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Snug Harbor Jazz Bistro",
+            "venue-link": "https://snugjazz.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "trad jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b2702f9c8d643157438961b",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
@@ -6251,53 +6980,6 @@
             "thumbnail": null,
             "name": "no_26.12.22_barnes_aurelien_PHAS_creole_christmas",
             "slug": "no-26-12-22-barnes-aurelien-phas-creole-christmas",
-            "city-name": "NOLA",
-            "category-name": "Concert",
-            "category-link": null,
-            "venue-name": "Preservation Hall",
-            "venue-link": "https://www.preservationhall.com/",
-            "tags-name": [
-              "New Orleans",
-              "jazz",
-              "trad jazz",
-              "All ages"
-            ],
-            "tags-link": [
-              null,
-              null,
-              null,
-              null
-            ]
-          }
-        },
-        {
-          "id": "6b1f9115e9922bc82731124b",
-          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-14T06:47:49.005Z",
-          "lastUpdated": "2026-12-14T06:47:49.005Z",
-          "createdOn": "2026-12-14T06:47:49.005Z",
-          "isArchived": false,
-          "isDraft": false,
-          "fieldData": {
-            "event-title": "Créole Christmas with the Preservation Hall All-Stars feat. Aurélien Barnes",
-            "city": "7a45f5b9b635e884a5956aaa2193dc09",
-            "feature": null,
-            "category": "690c1347dcc89dd7991187eb",
-            "venue": "6a318f2aaf8c17900974089f",
-            "start-date": "2026-12-21T19:30:00.000Z",
-            "event-time": "2:30PM & 3:45PM",
-            "event-description": "<p>Renowned New Orleans trumpeter <strong>Aurélien Barnes</strong> leads the Preservation Hall All-Stars band for 2 separate ticketed 45-Minute sets. </p><p>Preservation Hall presents intimate acoustic concerts featuring ensembles from a current collective of 60+ local master Traditional New Orleans Jazz practitioners. These master musicians have learned the traditional style from the greats that played before them at Preservation Hall. With a line-up changing nightly, the Preservation All Stars provide an ever-evolving take on the New Orleans Jazz tradition.</p><p>‍</p><p><strong><em>Sets at 2:30pm &amp;&nbsp;3:45pm </em></strong></p><p>Seating is very limited, so advance tickets are strongly suggested. Admission is All Ages. </p>",
-            "button-text": "TICKETS",
-            "button-link": "https://www.preservationhall.com/calendar/",
-            "tags": [
-              "6a34485985c35bb1302af3f2",
-              "6a3832d81051ca44000ec45e",
-              "6a3d8dccfbaf1d80d9b7c0e8",
-              "698171062ef8be261a524675"
-            ],
-            "thumbnail": null,
-            "name": "no_26.12.21_barnes_aurelien_PHAS_creole_christmas",
-            "slug": "no-26-12-21-barnes-aurelien-phas-creole-christmas",
             "city-name": "NOLA",
             "category-name": "Concert",
             "category-link": null,
