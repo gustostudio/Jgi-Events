@@ -1,12 +1,216 @@
 {
-  "fetchedAt": "2026-12-20T20:38:22.319Z",
+  "fetchedAt": "2026-12-20T23:07:33.334Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4785,
+      "itemCount": 4789,
       "items": [
+        {
+          "id": "6b283fa5b424d9871e4e25da",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:50:45.378Z",
+          "lastUpdated": "2026-12-20T20:50:45.378Z",
+          "createdOn": "2026-12-20T20:50:45.378Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "THE FRANCHISE feat. Kyle Roussel, Brandon Butler, Alvin Ford Jr, DJ Raymond, Kevin Lampton, Ishmael Cotton",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-27T04:00:00.000Z",
+            "event-time": "11PM",
+            "event-description": "<p>Once upon of time this group of elite musicians were once a band together and they were called <strong><em>The Franchise</em></strong>. While the guys have all had success in their respected careers, the band is getting back together for a special one time performance. The Franchise features all of its original members for the first time in many years! Be there or be square.</p><p><strong><em>FEATURING: </em></strong></p><p>Brandon Butler - keys </p><p>Kyle Roussel - keys </p><p>Ishmael Cotton - keys </p><p>Kevin Lampton - keys, vocals </p><p>DJ Raymond - bass </p><p>Alvin Ford Jr. - drums </p><p>‍</p><p>10pm Doors | 11pm Show</p><p>$30</p><p>CASH&nbsp;ONLY&nbsp;AT&nbsp;THE&nbsp;DOOR </p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.mapleleafbar.com/events/the-franchise",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a5409e42bdfdb9477100c16",
+              "6a86130657e9ffd8de24021b",
+              "6a3d97dc2feaaf8b3f175efa"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.26_the_franchise",
+            "slug": "no-26-12-26-the-franchise",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "funk fusion",
+              "gospel",
+              "soul"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283e45db123358414bcd0d",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:44:53.139Z",
+          "lastUpdated": "2026-12-20T20:44:53.139Z",
+          "createdOn": "2026-12-20T20:44:53.139Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Brian Richburg's New Legacy Christmas",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-27T01:00:00.000Z",
+            "event-time": "8PM",
+            "event-description": "<p>New Orleans native <strong><em>Brian Richburg Jr.</em></strong> returns home for a special evening celebrating the rich musical legacy of New Orleans. Bringing together multiple generations of local musicians and legendary artists, the night will be filled with the sounds of the city, timeless New Orleans classics, and beloved Christmas favorites. A celebration of music, culture, tradition, and the generations that keep the spirit of New Orleans alive. </p><p>7pm Doors |&nbsp;8pm Show </p><p>$20</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.mapleleafbar.com/events/brian-richburgs-new-legacy-christmas",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a3832d81051ca44000ec45e",
+              "6a3dc9a31d702c15e46d73e2",
+              "6a5409e42bdfdb9477100c16",
+              "6a3d97dc2feaaf8b3f175efa"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.26_richburg_brian_new_legacy_xmas",
+            "slug": "no-26-12-26-richburg-brian-new-legacy-xmas",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "jazz",
+              "jazz fusion",
+              "funk fusion",
+              "soul"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283da93c2a1657a5305eea",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:42:17.609Z",
+          "lastUpdated": "2026-12-20T20:42:17.609Z",
+          "createdOn": "2026-12-20T20:42:17.609Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "George Porter Jr's 79th Birthday Celebration!",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-26T02:00:00.000Z",
+            "event-time": "9PM",
+            "event-description": "<p>The pioneer of FUNK turns 79 this year! </p><p>Remember y'all it ain't Christmas - it's George's Birthday! </p><p>8pm Doors | 9pm Show </p><p>$30</p>",
+            "button-text": "TICKETS",
+            "button-link": "https://www.mapleleafbar.com/events/george-porter-jr-s-79th-birthday-celebration",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a5409e42bdfdb9477100c16",
+              "6a5409b58a3b83a3eda41c0e",
+              "6a3d97dc2feaaf8b3f175efa"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.25_george_porter_jr_bday",
+            "slug": "no-26-12-25-george-porter-jr-bday",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "funk fusion",
+              "psych-funk",
+              "soul"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "id": "6b283d0f823d3e78ab1d37c4",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-20T20:39:43.372Z",
+          "lastUpdated": "2026-12-20T20:39:43.372Z",
+          "createdOn": "2026-12-20T20:39:43.372Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Very Good Tuesdays ft. Ari Teitel, David Torkanowsky, Pat Casey, Peter Varnado, Brad Walker +sg",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "bfc03e88f9ceafa688540946cd9a5b81",
+            "category": "690c1347dcc89dd7991187eb",
+            "venue": "6a318a7a46aaea2ff1e0e135",
+            "start-date": "2026-12-23T01:00:00.000Z",
+            "event-time": "8PM - 12AM",
+            "event-description": "<p>Alex Wasily &amp;&nbsp;Ari Teitel present:&nbsp;</p><p><strong>VERY&nbsp;GOOD&nbsp;TUESDAYS </strong></p><p>rotating weekly jam </p><p>‍</p><p><strong>THIS&nbsp;WEEK&nbsp;FEATURING: </strong></p><p>Peter Varnado - drums </p><p>Pat Casey - bass </p><p>David Torkanowsky - keys </p><p>Ari Teitel - guitar </p><p>Brad Walker - saxophone </p><p>‍</p><p>7pm Doors </p><p><strong>8pm First Set </strong></p><p>10pm Second Set </p><p>‍</p><p>$15 Advance // $20 Door </p><p>21+</p>",
+            "button-text": "DETAILS & TICKETS ",
+            "button-link": "https://www.mapleleafbar.com/calendar",
+            "tags": [
+              "6a34485985c35bb1302af3f2",
+              "6a38d5cd9d169080eff44009",
+              "6a5409e42bdfdb9477100c16",
+              "6a3dc9a31d702c15e46d73e2",
+              "6a3dbe6a496c109a25be6519"
+            ],
+            "thumbnail": null,
+            "name": "no_26.12.22_very_good_tuesdays",
+            "slug": "no-26-12-22-very-good-tuesdays",
+            "city-name": "NOLA",
+            "feature-name": "JGI Pick",
+            "category-name": "Concert",
+            "category-link": null,
+            "venue-name": "Maple Leaf Bar",
+            "venue-link": "https://www.mapleleafbar.com/",
+            "tags-name": [
+              "New Orleans",
+              "funk",
+              "funk fusion",
+              "jazz fusion",
+              "contemporary jazz"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b283c758830601a4e92ef17",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
