@@ -1,12 +1,58 @@
 {
-  "fetchedAt": "2026-12-24T02:51:34.807Z",
+  "fetchedAt": "2026-12-24T05:09:33.486Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4799,
+      "itemCount": 4800,
       "items": [
+        {
+          "id": "6b2c9fdd082210d23d878809",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-24T04:30:28.095Z",
+          "lastUpdated": "2026-12-24T04:30:28.095Z",
+          "createdOn": "2026-12-24T04:30:21.795Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Pattern and Tone: Assemblage Dolls",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2027-01-23T15:00:00.000Z",
+            "event-time": "10:00AM-12:00PM",
+            "event-description": "<p>JGI New Orleans, in partnership with Community Book Center and Amy Bryan would like to invite you to a special collaborative workshop featuring the art-making of doll assemblage.</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/pattern-and-tone-assemblage-dolls-featuring-artist-and-educator-amy-bryan-tickets-2007793770215?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing",
+            "tags": [
+              "6a88ddad28354cce4ed956c7",
+              "6aadad194bcfd5be44c3dd3b"
+            ],
+            "thumbnail": {
+              "fileId": "6b2c9fc41c3885f205035de3",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b2c9fc41c3885f205035de3_Sherri%20Lumpkin_artwork.jpg",
+              "alt": null
+            },
+            "name": "no_27.01.23_patternandtone",
+            "slug": "no-27-01-23-patternandtone",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "art",
+              "workshop"
+            ],
+            "tags-link": [
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b29a58ee66e0af430efaeac",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
