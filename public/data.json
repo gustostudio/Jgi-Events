@@ -1,12 +1,61 @@
 {
-  "fetchedAt": "2026-12-27T11:37:19.423Z",
+  "fetchedAt": "2026-12-27T18:10:38.265Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 4836,
+      "itemCount": 4837,
       "items": [
+        {
+          "id": "6b314a3ba7b1897cc4571ab8",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2026-12-27T17:26:38.935Z",
+          "lastUpdated": "2026-12-27T17:26:38.935Z",
+          "createdOn": "2026-12-27T17:26:19.398Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Pattern and Tone: Duncanson and Bannister, featuring artist and educator Amy Bryan",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2027-02-13T15:00:00.000Z",
+            "event-time": "10:00AM-12:00PM",
+            "event-description": "<p>Explore the landscapes of Robert S. Duncanson and Edward Mitchell Bannister, two important African American landscape artists who found inspiration in the natural world. Participants will explore color, light, atmosphere, and composition while creating their own landscape painting inspired by these artists.</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/pattern-and-tone-duncanson-and-bannister-featuring-artist-amy-bryan-tickets-2007961591172?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing",
+            "tags": [
+              "6a88ddad28354cce4ed956c7",
+              "6aadad194bcfd5be44c3dd3b",
+              "6acbaf2c968645fd9f1fd166"
+            ],
+            "thumbnail": {
+              "fileId": "6b3149e00cc0f9017c5217e3",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b3149e00cc0f9017c5217e3_images-2.jpg",
+              "alt": null
+            },
+            "name": "no_270213_patternandtone",
+            "slug": "no-270213-patternandtone",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "art",
+              "workshop",
+              "outdoors"
+            ],
+            "tags-link": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b3059be2a89dbe9f3cf1ef8",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
@@ -1844,13 +1893,13 @@
         {
           "id": "6b2c9fdd082210d23d878809",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
-          "lastPublished": "2026-12-24T04:30:28.095Z",
-          "lastUpdated": "2026-12-24T04:30:28.095Z",
+          "lastPublished": "2026-12-27T17:27:42.702Z",
+          "lastUpdated": "2026-12-27T17:27:42.702Z",
           "createdOn": "2026-12-24T04:30:21.795Z",
           "isArchived": false,
           "isDraft": false,
           "fieldData": {
-            "event-title": "Pattern and Tone: Assemblage Dolls",
+            "event-title": "Pattern and Tone: Assemblage Dolls featuring artist and educator Amy Bryan",
             "city": "7a45f5b9b635e884a5956aaa2193dc09",
             "feature": "232cceb32b7640f81ef61d250000f0bd",
             "category": "69bd70d4f6233027dda7ae08",
