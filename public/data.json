@@ -1,12 +1,58 @@
 {
-  "fetchedAt": "2027-01-02T09:27:58.018Z",
+  "fetchedAt": "2027-01-02T16:47:19.021Z",
   "siteId": "69032fdb6b02b3d538173e9e",
   "collections": {
     "697b17d1196b23a749bea2c1": {
       "id": "697b17d1196b23a749bea2c1",
       "displayName": "collection",
-      "itemCount": 5286,
+      "itemCount": 5287,
       "items": [
+        {
+          "id": "6b391626eaf81b003fbae08e",
+          "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
+          "lastPublished": "2027-01-02T15:22:18.036Z",
+          "lastUpdated": "2027-01-02T15:22:18.036Z",
+          "createdOn": "2027-01-02T15:22:14.809Z",
+          "isArchived": false,
+          "isDraft": false,
+          "fieldData": {
+            "event-title": "Pattern and Tone: John Biggers, featuring Artist and Educator Amy Bryan",
+            "city": "7a45f5b9b635e884a5956aaa2193dc09",
+            "feature": "232cceb32b7640f81ef61d250000f0bd",
+            "category": "69bd70d4f6233027dda7ae08",
+            "venue": "6a88de147b6a26f86c9c5fd8",
+            "start-date": "2027-04-03T14:00:00.000Z",
+            "event-time": "10:00AM-12:00PM",
+            "event-description": "<p>Come discover the powerful artwork of John Biggers.</p><p>John Biggers explored African American life, culture, community, and the human experience. </p><p>‍</p>",
+            "button-text": "Register",
+            "button-link": "https://www.eventbrite.com/e/pattern-and-tone-john-biggers-featuring-artist-and-educator-amy-bryan-tickets-2008389040685?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing",
+            "tags": [
+              "6a88ddad28354cce4ed956c7",
+              "6aadad194bcfd5be44c3dd3b"
+            ],
+            "thumbnail": {
+              "fileId": "6b39158b4ab914e47eb5254b",
+              "url": "https://cdn.prod.website-files.com/6909c3972c42c20cbc4f1f17/6b39158b4ab914e47eb5254b_images-2.jpg",
+              "alt": null
+            },
+            "name": "no_27.04.03_patternandtone",
+            "slug": "no-27-04-03-patternandtone",
+            "city-name": "NOLA",
+            "feature-name": "JGI LIVE",
+            "category-name": "Workshop",
+            "category-link": null,
+            "venue-name": "Historic St. Luke's ",
+            "venue-link": null,
+            "tags-name": [
+              "art",
+              "workshop"
+            ],
+            "tags-link": [
+              null,
+              null
+            ]
+          }
+        },
         {
           "id": "6b3873fe40c95ddba2bfd65e",
           "cmsLocaleId": "6909c3972c42c20cbc4f1f16",
